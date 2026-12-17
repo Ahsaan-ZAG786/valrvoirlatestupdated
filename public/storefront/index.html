@@ -1,0 +1,3619 @@
+<!doctype html>
+<html lang="en-GB">
+
+<head>
+    <base href="/storefront/">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <title>VALEVOIR | Home, Kitchen & Laundry Essentials</title>
+    <meta name="description"
+        content="Kitchen, cooking, baking, laundry, storage and electricals for the home. Free UK delivery over £40.">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <meta name="theme-color" content="#4E0F9E">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+    <style>
+        :root {
+            --p: #4E0F9E;
+            --p2: #7A3FE0;
+            --pl: #EFE8FB;
+            --pk: #E4137C;
+            --ink: #1E1535;
+            --mu: #6C6585;
+            --bg: #F6F4FA;
+            --ln: #E3DDEF;
+            --w: #fff
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--ink);
+            font: 400 15px/1.55 'Plus Jakarta Sans', system-ui, sans-serif;
+            overflow-x: hidden
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: Fraunces, Georgia, serif;
+            font-weight: 600;
+            line-height: 1.1;
+            margin: 0
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none
+        }
+
+        button,
+        input,
+        select {
+            font: inherit;
+            color: inherit
+        }
+
+        button {
+            cursor: pointer
+        }
+
+        svg.i {
+            width: 22px;
+            height: 22px;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 1.8;
+            stroke-linecap: round;
+            stroke-linejoin: round
+        }
+
+        :focus-visible {
+            outline: 2px solid var(--p2);
+            outline-offset: 2px
+        }
+
+        .w {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 20px
+        }
+
+        .mu {
+            color: var(--mu)
+        }
+
+        #ann {
+            background: var(--p);
+            color: #fff;
+            font-size: 13px;
+            font-weight: 600;
+            overflow: hidden;
+            white-space: nowrap;
+            padding: 8px 0
+        }
+
+        #ann div {
+            display: inline-block;
+            animation: mq 28s linear infinite
+        }
+
+        #ann span {
+            margin: 0 34px
+        }
+
+        @keyframes mq {
+            to {
+                transform: translateX(-50%)
+            }
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 30;
+            background: #fff;
+            border-bottom: 1px solid var(--ln)
+        }
+
+        .hd {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+            height: 72px
+        }
+
+        .logo {
+            font: 600 27px Fraunces, serif;
+            color: var(--p);
+            letter-spacing: .06em;
+            display: flex;
+            align-items: center;
+            gap: 8px
+        }
+
+        .logo b {
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            background: var(--p);
+            color: #fff;
+            display: grid;
+            place-items: center;
+            font-size: 18px;
+            transition: transform .6s
+        }
+
+        .logo:hover b {
+            transform: rotate(360deg)
+        }
+
+        .sb {
+            flex: 1;
+            max-width: 520px;
+            position: relative
+        }
+
+        .sb input {
+            width: 100%;
+            border: 1.5px solid var(--ln);
+            border-radius: 30px;
+            padding: 11px 48px 11px 20px;
+            background: var(--bg);
+            transition: .25s
+        }
+
+        .sb input:focus {
+            border-color: var(--p2);
+            background: #fff;
+            box-shadow: 0 0 0 4px var(--pl);
+            outline: 0
+        }
+
+        .sb svg {
+            position: absolute;
+            right: 16px;
+            top: 11px;
+            color: var(--p)
+        }
+
+        .ics {
+            display: flex;
+            gap: 6px;
+            margin-left: auto
+        }
+
+        .ib {
+            position: relative;
+            background: none;
+            border: 0;
+            padding: 8px 10px;
+            display: grid;
+            justify-items: center;
+            font-size: 11px;
+            color: var(--ink);
+            transition: color .2s
+        }
+
+        .ib:hover {
+            color: var(--p2)
+        }
+
+        .bg {
+            position: absolute;
+            top: 0;
+            right: 3px;
+            background: var(--pk);
+            color: #fff;
+            font-size: 11px;
+            font-weight: 700;
+            min-width: 18px;
+            height: 18px;
+            border-radius: 9px;
+            display: grid;
+            place-items: center
+        }
+
+        .bg.bump {
+            animation: bp .4s
+        }
+
+        @keyframes bp {
+            50% {
+                transform: scale(1.5)
+            }
+        }
+
+        nav {
+            border-top: 1px solid var(--ln)
+        }
+
+        nav .w {
+            display: flex;
+            justify-content: center;
+            gap: 6px;
+            overflow-x: auto;
+            scrollbar-width: none
+        }
+
+        nav a {
+            padding: 13px 16px;
+            font-weight: 600;
+            font-size: 14px;
+            position: relative;
+            white-space: nowrap
+        }
+
+        nav a:after {
+            content: "";
+            position: absolute;
+            left: 16px;
+            right: 16px;
+            bottom: 6px;
+            height: 2px;
+            background: var(--p2);
+            transform: scaleX(0);
+            transition: transform .3s
+        }
+
+        nav a:hover:after,
+        nav a.on:after {
+            transform: scaleX(1)
+        }
+
+        nav a.of {
+            color: var(--pk)
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background: var(--p);
+            color: #fff;
+            border: 2px solid var(--p);
+            border-radius: 30px;
+            padding: 13px 28px;
+            font-weight: 700;
+            position: relative;
+            overflow: hidden;
+            transition: .25s
+        }
+
+        .btn:after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -80%;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .35), transparent);
+            transform: skewX(-20deg)
+        }
+
+        .btn:hover:after {
+            left: 130%;
+            transition: left .7s
+        }
+
+        .btn:hover {
+            background: var(--p2);
+            border-color: var(--p2);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(78, 15, 158, .3)
+        }
+
+        .btn:active {
+            transform: scale(.97)
+        }
+
+        .btn.o {
+            background: #fff;
+            color: var(--p)
+        }
+
+        .btn.o:hover {
+            background: var(--p);
+            color: #fff
+        }
+
+        .btn:disabled {
+            opacity: .5;
+            pointer-events: none
+        }
+
+        .btn.k {
+            background: var(--pk);
+            border-color: var(--pk)
+        }
+
+        .hero {
+            background: linear-gradient(120deg, #2B0A5E, var(--p) 55%, #8A3FE8);
+            color: #fff;
+            position: relative;
+            overflow: hidden
+        }
+
+        .hero .w {
+            display: grid;
+            grid-template-columns: 1.1fr 1fr;
+            gap: 30px;
+            align-items: center;
+            min-height: 520px;
+            position: relative;
+            z-index: 2
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 5.4vw, 68px);
+            margin-bottom: 18px
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 46ch;
+            opacity: .92;
+            margin: 0 0 28px
+        }
+
+        .tag {
+            display: inline-block;
+            background: var(--pk);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 13px;
+            margin-bottom: 18px;
+            animation: pl 2.4s infinite
+        }
+
+        @keyframes pl {
+            50% {
+                box-shadow: 0 0 0 10px rgba(228, 19, 124, 0)
+            }
+
+            0% {
+                box-shadow: 0 0 0 0 rgba(228, 19, 124, .6)
+            }
+        }
+
+        .bl {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(60px);
+            opacity: .5;
+            animation: fl 9s ease-in-out infinite
+        }
+
+        .bl.a {
+            width: 380px;
+            height: 380px;
+            background: #B07BFF;
+            right: -60px;
+            top: -80px
+        }
+
+        .bl.b {
+            width: 300px;
+            height: 300px;
+            background: var(--pk);
+            left: 30%;
+            bottom: -140px;
+            animation-delay: -4s
+        }
+
+        @keyframes fl {
+            50% {
+                transform: translate(-40px, 30px) scale(1.15)
+            }
+        }
+
+        .hs {
+            position: relative;
+            height: 440px
+        }
+
+        .hs .pc {
+            position: absolute;
+            width: 210px;
+            animation: bob 5s ease-in-out infinite
+        }
+
+        .hs .pc:nth-child(1) {
+            left: 2%;
+            top: 50px;
+            transform: rotate(-6deg)
+        }
+
+        .hs .pc:nth-child(2) {
+            left: 34%;
+            top: 0;
+            width: 250px;
+            animation-delay: -1.5s;
+            z-index: 2
+        }
+
+        .hs .pc:nth-child(3) {
+            right: 0;
+            top: 90px;
+            animation-delay: -3s
+        }
+
+        @keyframes bob {
+            50% {
+                translate: 0 -16px
+            }
+        }
+
+        .tr {
+            background: #fff;
+            border-bottom: 1px solid var(--ln)
+        }
+
+        .tr .w {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px
+        }
+
+        .tr div {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            padding: 18px 6px
+        }
+
+        .tr svg {
+            color: var(--p2);
+            width: 34px;
+            height: 34px;
+            flex: none;
+            transition: transform .4s
+        }
+
+        .tr div:hover svg {
+            transform: translateY(-4px) rotate(-8deg)
+        }
+
+        .tr b {
+            display: block;
+            font-size: 14px
+        }
+
+        .tr small {
+            color: var(--mu);
+            font-size: 12.5px
+        }
+
+        section {
+            padding: 54px 0
+        }
+
+        .sh {
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            margin-bottom: 26px;
+            gap: 12px
+        }
+
+        .sh h2 {
+            font-size: clamp(26px, 3.2vw, 36px)
+        }
+
+        .sh a {
+            color: var(--p);
+            font-weight: 700
+        }
+
+        .sh a:hover {
+            text-decoration: underline
+        }
+
+        .cats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px
+        }
+
+        .ct {
+            border-radius: 16px;
+            overflow: hidden;
+            background: #fff;
+            box-shadow: 0 2px 10px rgba(30, 21, 53, .06);
+            transition: .35s;
+            display: block
+        }
+
+        .ct:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 16px 34px rgba(78, 15, 158, .18)
+        }
+
+        .ct .im {
+            aspect-ratio: 16/9;
+            overflow: hidden
+        }
+
+        .ct .im svg {
+            width: 100%;
+            height: 100%;
+            transition: transform .6s
+        }
+
+        .ct:hover .im svg {
+            transform: scale(1.08)
+        }
+
+        .ct div.t {
+            padding: 14px 18px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center
+        }
+
+        .ct h3 {
+            font-size: 20px
+        }
+
+        .ct small {
+            color: var(--mu)
+        }
+
+        .ct .ar {
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            background: var(--pl);
+            display: grid;
+            place-items: center;
+            color: var(--p);
+            transition: .3s
+        }
+
+        .ct:hover .ar {
+            background: var(--p);
+            color: #fff;
+            transform: translateX(4px)
+        }
+
+        .gr {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px
+        }
+
+        .pc {
+            background: #fff;
+            border-radius: 14px;
+            position: relative;
+            transition: .3s;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid transparent
+        }
+
+        .pc:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 14px 30px rgba(78, 15, 158, .15);
+            border-color: var(--ln)
+        }
+
+        .pc .im {
+            aspect-ratio: 1;
+            overflow: hidden;
+            border-radius: 14px 14px 0 0;
+            display: block
+        }
+
+        .pc .im svg,
+        .pc .im img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .5s
+        }
+
+        .pc:hover .im svg,
+        .pc:hover .im img {
+            transform: scale(1.07)
+        }
+
+        .bd {
+            display: flex;
+            gap: 6px;
+            padding: 12px 14px 0;
+            font-size: 11px;
+            font-weight: 700
+        }
+
+        .bd span {
+            padding: 2px 8px;
+            border-radius: 3px;
+            background: #B6D338;
+            color: #1c2a00
+        }
+
+        .bd span.s {
+            background: #B3122B;
+            color: #fff
+        }
+
+        .pc .t {
+            padding: 6px 14px 0;
+            font-weight: 600;
+            font-size: 14.5px;
+            line-height: 1.35;
+            flex: 1
+        }
+
+        .rt {
+            padding: 2px 14px;
+            font-size: 12px;
+            color: var(--mu);
+            display: flex;
+            gap: 4px;
+            align-items: center
+        }
+
+        .rt svg {
+            width: 13px;
+            height: 13px;
+            fill: #F5A623;
+            stroke: none
+        }
+
+        .pr {
+            padding: 4px 14px 16px;
+            font-weight: 700;
+            font-size: 17px
+        }
+
+        .pr s {
+            color: var(--mu);
+            font-weight: 400;
+            font-size: 14px;
+            margin-left: 6px
+        }
+
+        .pr.sl {
+            color: #B3122B
+        }
+
+        .qa {
+            position: absolute;
+            right: 12px;
+            top: calc(100% - 100% + 0px);
+        }
+
+        .pc .qa {
+            top: auto;
+            bottom: auto;
+            right: 12px;
+            margin-top: -22px;
+            position: absolute;
+            top: calc(var(--h, 0px))
+        }
+
+        .qb {
+            position: absolute;
+            right: 12px;
+            top: calc(100% - 118px);
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: var(--p);
+            color: #fff;
+            border: 3px solid #fff;
+            display: grid;
+            place-items: center;
+            transition: .25s
+        }
+
+        .qb:hover {
+            background: var(--pk);
+            transform: scale(1.15) rotate(-10deg)
+        }
+
+        .qb:disabled {
+            background: #aaa
+        }
+
+        .wb {
+            position: absolute;
+            left: 10px;
+            top: 10px;
+            background: rgba(255, 255, 255, .9);
+            border: 0;
+            border-radius: 50%;
+            width: 34px;
+            height: 34px;
+            display: grid;
+            place-items: center;
+            transform: scale(0);
+            transition: .25s
+        }
+
+        .pc:hover .wb,
+        .wb[aria-pressed=true] {
+            transform: scale(1)
+        }
+
+        .wb[aria-pressed=true] {
+            color: var(--pk)
+        }
+
+        .wb[aria-pressed=true] svg {
+            fill: var(--pk)
+        }
+
+        .wb:active {
+            animation: bp .3s
+        }
+
+        .pro {
+            display: grid;
+            grid-template-columns: 1.15fr 1fr;
+            gap: 50px;
+            align-items: center;
+            border-radius: 24px;
+            overflow: hidden;
+            background: linear-gradient(120deg, #EFE8FB, #D9C8F7);
+            padding: 0 0 0 50px
+        }
+
+        .pro h2 {
+            font-size: clamp(28px, 3.6vw, 44px);
+            margin: 12px 0
+        }
+
+        .pro .im svg {
+            width: 100%;
+            display: block;
+            height: 380px
+        }
+
+        .pro p {
+            max-width: 42ch
+        }
+
+        .rv {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px
+        }
+
+        .rv div {
+            background: #fff;
+            border-radius: 14px;
+            padding: 24px;
+            transition: .3s
+        }
+
+        .rv div:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 24px rgba(78, 15, 158, .12)
+        }
+
+        .rv .st {
+            display: flex;
+            gap: 2px;
+            color: #F5A623;
+            margin-bottom: 10px
+        }
+
+        .rv svg {
+            width: 16px;
+            height: 16px;
+            fill: #F5A623;
+            stroke: none
+        }
+
+        .rv b {
+            display: block;
+            margin-top: 12px;
+            font-size: 13px
+        }
+
+        .nl {
+            background: var(--p);
+            color: #fff;
+            text-align: center
+        }
+
+        .nl form {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            margin-top: 18px;
+            flex-wrap: wrap
+        }
+
+        .nl input {
+            border: 0;
+            border-radius: 30px;
+            padding: 13px 22px;
+            width: min(340px, 100%)
+        }
+
+        footer {
+            background: #2D2342;
+            color: #d9d3e8;
+            padding: 50px 0 24px;
+            font-size: 14px
+        }
+
+        footer .f {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px
+        }
+
+        footer h4 {
+            color: #fff;
+            margin: 0 0 12px;
+            font-size: 15px
+        }
+
+        footer a {
+            display: block;
+            padding: 3px 0;
+            opacity: .85;
+            transition: .2s
+        }
+
+        footer a:hover {
+            opacity: 1;
+            padding-left: 5px
+        }
+
+        .pay {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-top: 26px;
+            border-top: 1px solid #473c60;
+            padding-top: 20px;
+            align-items: center
+        }
+
+        .pay span {
+            background: #fff;
+            color: #222;
+            font-weight: 800;
+            font-size: 11px;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-style: italic
+        }
+
+        .pg {
+            padding: 28px 0 60px
+        }
+
+        .bc {
+            font-size: 13px;
+            color: var(--mu);
+            margin-bottom: 18px
+        }
+
+        .bc a:hover {
+            color: var(--p)
+        }
+
+        .ph {
+            text-align: center;
+            margin-bottom: 26px
+        }
+
+        .ph h1 {
+            font-size: 40px
+        }
+
+        .fl {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 24px;
+            justify-content: center
+        }
+
+        .fl button,
+        .fl select {
+            border: 1.5px solid var(--ln);
+            background: #fff;
+            border-radius: 30px;
+            padding: 8px 18px;
+            font-weight: 600;
+            transition: .2s
+        }
+
+        .fl button:hover,
+        .fl button.on {
+            background: var(--p);
+            color: #fff;
+            border-color: var(--p)
+        }
+
+        .pd {
+            display: grid;
+            grid-template-columns: 1.1fr 1fr;
+            gap: 44px
+        }
+
+        .pd .mi {
+            border-radius: 18px;
+            overflow: hidden;
+            background: #fff;
+            aspect-ratio: 1
+        }
+
+        .pd .mi svg,
+        .pd .mi img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            animation: zi .5s
+        }
+
+        @keyframes zi {
+            from {
+                opacity: 0;
+                transform: scale(1.04)
+            }
+        }
+
+        .th {
+            display: flex;
+            gap: 10px;
+            margin-top: 12px
+        }
+
+        .th button {
+            width: 78px;
+            height: 78px;
+            border: 2px solid var(--ln);
+            border-radius: 10px;
+            padding: 0;
+            overflow: hidden;
+            background: #fff
+        }
+
+        .th button[aria-pressed=true] {
+            border-color: var(--p)
+        }
+
+        .th svg,
+        .th img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover
+        }
+
+        .pd h1 {
+            font-size: 32px
+        }
+
+        .big {
+            font-size: 32px;
+            font-weight: 700;
+            margin: 14px 0 2px
+        }
+
+        .big s {
+            font-size: 18px;
+            color: var(--mu);
+            font-weight: 400
+        }
+
+        .sv {
+            color: var(--pk);
+            font-weight: 700;
+            font-size: 15px;
+            margin-left: 8px
+        }
+
+        .vb {
+            display: flex;
+            gap: 8px;
+            margin: 12px 0
+        }
+
+        .vb button {
+            border: 1.5px solid var(--ln);
+            background: #fff;
+            border-radius: 8px;
+            padding: 8px 16px;
+            font-weight: 600
+        }
+
+        .vb button[aria-pressed=true] {
+            border-color: var(--p);
+            background: var(--pl);
+            color: var(--p)
+        }
+
+        .bx {
+            background: #fff;
+            border-radius: 14px;
+            padding: 6px 18px;
+            margin: 18px 0
+        }
+
+        .bx div {
+            display: flex;
+            gap: 14px;
+            padding: 14px 0;
+            border-bottom: 1px solid var(--ln);
+            align-items: center
+        }
+
+        .bx div:last-child {
+            border: 0
+        }
+
+        .bx svg {
+            color: var(--p2);
+            flex: none
+        }
+
+        .bx small {
+            display: block;
+            color: var(--mu)
+        }
+
+        details {
+            background: #fff;
+            border-radius: 12px;
+            padding: 16px 20px;
+            margin-bottom: 10px
+        }
+
+        summary {
+            font-weight: 700;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between
+        }
+
+        summary:after {
+            content: "+";
+            font-size: 20px;
+            color: var(--p);
+            transition: transform .3s
+        }
+
+        details[open] summary:after {
+            transform: rotate(45deg)
+        }
+
+        details p {
+            margin: 10px 0 0;
+            color: var(--mu)
+        }
+
+        .q {
+            display: inline-flex;
+            border: 1.5px solid var(--ln);
+            border-radius: 30px;
+            background: #fff;
+            align-items: center
+        }
+
+        .q button {
+            width: 38px;
+            height: 38px;
+            border: 0;
+            background: none;
+            font-size: 18px;
+            color: var(--p)
+        }
+
+        .q span {
+            min-width: 26px;
+            text-align: center;
+            font-weight: 700
+        }
+
+        #ov {
+            position: fixed;
+            inset: 0;
+            background: rgba(30, 21, 53, .5);
+            opacity: 0;
+            pointer-events: none;
+            transition: .3s;
+            z-index: 40
+        }
+
+        #ov.on {
+            opacity: 1;
+            pointer-events: auto
+        }
+
+        #dr {
+            position: fixed;
+            top: 0;
+            right: 0;
+            height: 100%;
+            width: min(420px, 100%);
+            background: #fff;
+            z-index: 50;
+            transform: translateX(105%);
+            transition: transform .4s cubic-bezier(.2, .8, .2, 1);
+            display: flex;
+            flex-direction: column
+        }
+
+        #dr.on {
+            transform: none
+        }
+
+        #dr .hh {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+            border-bottom: 1px solid var(--ln);
+            align-items: center
+        }
+
+        #dr .bd2 {
+            flex: 1;
+            overflow: auto;
+            padding: 10px 20px
+        }
+
+        #dr .ft {
+            padding: 20px;
+            border-top: 1px solid var(--ln)
+        }
+
+        .fb {
+            height: 8px;
+            background: var(--pl);
+            border-radius: 4px;
+            overflow: hidden;
+            margin: 8px 0
+        }
+
+        .fb i {
+            display: block;
+            height: 100%;
+            background: linear-gradient(90deg, var(--p2), var(--pk));
+            transition: width .6s
+        }
+
+        .ln {
+            display: grid;
+            grid-template-columns: 76px 1fr auto;
+            gap: 14px;
+            padding: 14px 0;
+            border-bottom: 1px solid var(--ln);
+            align-items: center
+        }
+
+        .ln .im {
+            border-radius: 8px;
+            overflow: hidden;
+            width: 76px;
+            height: 76px
+        }
+
+        .ln svg,
+        .ln img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover
+        }
+
+        .ln button.rm {
+            background: none;
+            border: 0;
+            color: var(--mu);
+            text-decoration: underline;
+            font-size: 12px;
+            padding: 0
+        }
+
+        .cg {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr;
+            gap: 30px;
+            align-items: start
+        }
+
+        .cd {
+            background: #fff;
+            border-radius: 14px;
+            padding: 24px;
+            margin-bottom: 18px
+        }
+
+        .cd h2 {
+            font-size: 22px;
+            margin-bottom: 14px
+        }
+
+        .cd label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 12px
+        }
+
+        .cd input {
+            display: block;
+            width: 100%;
+            margin-top: 4px;
+            border: 1.5px solid var(--ln);
+            border-radius: 10px;
+            padding: 11px 14px;
+            transition: .2s
+        }
+
+        .cd input:focus {
+            border-color: var(--p2);
+            box-shadow: 0 0 0 4px var(--pl);
+            outline: 0
+        }
+
+        .g2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0 14px
+        }
+
+        .sm div {
+            display: flex;
+            justify-content: space-between;
+            padding: 6px 0
+        }
+
+        .sm .tot {
+            font-size: 20px;
+            font-weight: 700;
+            border-top: 1px solid var(--ln);
+            margin-top: 8px;
+            padding-top: 12px
+        }
+
+        .er {
+            color: #B3122B;
+            font-weight: 600;
+            display: none;
+            margin: 8px 0
+        }
+
+        .ok {
+            text-align: center;
+            padding: 60px 20px;
+            background: #fff;
+            border-radius: 20px
+        }
+
+        .ok .ck {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: var(--p);
+            color: #fff;
+            display: grid;
+            place-items: center;
+            margin: 0 auto 20px;
+            animation: pop .6s
+        }
+
+        .ok svg {
+            width: 42px;
+            height: 42px;
+            stroke-width: 3;
+            stroke-dasharray: 40;
+            animation: dw .8s .3s backwards
+        }
+
+        @keyframes pop {
+            from {
+                transform: scale(0)
+            }
+        }
+
+        @keyframes dw {
+            from {
+                stroke-dashoffset: 40
+            }
+        }
+
+        #ts {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translate(-50%, 120px);
+            background: var(--ink);
+            color: #fff;
+            padding: 13px 24px;
+            border-radius: 30px;
+            z-index: 60;
+            transition: .4s;
+            font-weight: 600
+        }
+
+        #ts.on {
+            transform: translate(-50%, 0)
+        }
+
+        .sk {
+            background: linear-gradient(90deg, #eee, #f8f8f8, #eee);
+            background-size: 200%;
+            animation: sh 1.2s infinite;
+            border-radius: 14px;
+            aspect-ratio: 3/4
+        }
+
+        @keyframes sh {
+            to {
+                background-position: -200%
+            }
+        }
+
+        .rvl {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: .7s
+        }
+
+        .rvl.vis {
+            opacity: 1;
+            transform: none
+        }
+
+        @media(max-width:900px) {
+
+            .hero .w,
+            .pd,
+            .cg,
+            .pro {
+                grid-template-columns: 1fr
+            }
+
+            .hs {
+                height: 300px
+            }
+
+            .hs .pc {
+                width: 140px !important
+            }
+
+            .gr {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .cats,
+            .rv {
+                grid-template-columns: 1fr
+            }
+
+            .tr .w {
+                grid-template-columns: 1fr 1fr
+            }
+
+            footer .f {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .sb {
+                display: none
+            }
+
+            .pro {
+                padding: 30px 24px 0
+            }
+
+            .ib small {
+                display: none
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+            * {
+                animation: none !important;
+                transition: none !important
+            }
+
+            .rvl {
+                opacity: 1;
+                transform: none
+            }
+        }
+
+        .imw {
+            position: relative
+        }
+
+        .qb {
+            top: auto;
+            bottom: -21px
+        }
+
+        .bd {
+            padding-top: 28px
+        }
+
+        .hs .pc .im {
+            aspect-ratio: 1/1.05
+        }
+
+        .ct .im img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform .6s
+        }
+
+        .ct:hover .im img {
+            transform: scale(1.08)
+        }
+
+        .pro .im img {
+            width: 100%;
+            height: 380px;
+            object-fit: cover;
+            display: block
+        }
+
+        .pay .pb {
+            background: #fff;
+            border-radius: 6px;
+            height: 34px;
+            padding: 0 12px;
+            display: flex;
+            align-items: center
+        }
+
+        .pay .pb img {
+            height: 22px;
+            width: auto;
+            display: block
+        }
+
+        .ig {
+            display: grid;
+            grid-template-columns: 230px 1fr;
+            gap: 34px;
+            align-items: start
+        }
+
+        .in {
+            background: #fff;
+            border-radius: 14px;
+            padding: 10px;
+            position: sticky;
+            top: 130px
+        }
+
+        .in a {
+            display: block;
+            padding: 9px 14px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 14px;
+            transition: .2s
+        }
+
+        .in a:hover {
+            background: var(--pl);
+            color: var(--p)
+        }
+
+        .in a.on {
+            background: var(--p);
+            color: #fff
+        }
+
+        .in h5 {
+            margin: 12px 14px 4px;
+            font-size: 11px;
+            color: var(--mu);
+            font-weight: 700;
+            letter-spacing: .06em
+        }
+
+        .ia {
+            background: #fff;
+            border-radius: 16px;
+            padding: 34px 38px;
+            animation: zi .4s
+        }
+
+        .ia h1 {
+            font-size: 34px;
+            margin-bottom: 6px
+        }
+
+        .ia h2 {
+            font-size: 22px;
+            margin: 26px 0 8px
+        }
+
+        .ia p,
+        .ia li {
+            color: #463f5e;
+            max-width: 72ch
+        }
+
+        .ia .lead {
+            font-size: 17px;
+            color: var(--mu);
+            margin: 0 0 20px
+        }
+
+        .ia a.u {
+            color: var(--p);
+            font-weight: 600;
+            text-decoration: underline
+        }
+
+        .ia table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 14px 0
+        }
+
+        .ia th,
+        .ia td {
+            text-align: left;
+            padding: 12px 14px;
+            border-bottom: 1px solid var(--ln)
+        }
+
+        .ia th {
+            background: var(--pl);
+            color: var(--p)
+        }
+
+        .hc {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+            margin-top: 20px
+        }
+
+        .hc a {
+            background: var(--bg);
+            border-radius: 12px;
+            padding: 20px;
+            transition: .3s
+        }
+
+        .hc a:hover {
+            transform: translateY(-4px);
+            background: var(--pl)
+        }
+
+        .hc b {
+            display: block;
+            margin-bottom: 4px;
+            color: var(--p)
+        }
+
+        .hc small {
+            color: var(--mu)
+        }
+
+        .ia details {
+            background: var(--bg)
+        }
+
+        .cn2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 26px
+        }
+
+        .ia label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 12px
+        }
+
+        .ia input,
+        .ia textarea {
+            display: block;
+            width: 100%;
+            margin-top: 4px;
+            border: 1.5px solid var(--ln);
+            border-radius: 10px;
+            padding: 11px 14px;
+            font: inherit
+        }
+
+        .ia input:focus,
+        .ia textarea:focus {
+            border-color: var(--p2);
+            outline: 0;
+            box-shadow: 0 0 0 4px var(--pl)
+        }
+
+        .ap {
+            width: 100%;
+            height: 50px;
+            border-radius: 10px;
+            border: 1.5px solid var(--ink);
+            background: #fff;
+            display: grid;
+            place-items: center;
+            transition: .2s
+        }
+
+        .ap:hover {
+            background: var(--bg);
+            transform: translateY(-2px)
+        }
+
+        .ap img {
+            height: 26px
+        }
+
+        .or {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--mu);
+            font-size: 13px;
+            margin: 16px 0
+        }
+
+        .or:before,
+        .or:after {
+            content: "";
+            flex: 1;
+            height: 1px;
+            background: var(--ln)
+        }
+
+        .or span {
+            order: 1
+        }
+
+        .or:after {
+            order: 2
+        }
+
+        .cnw {
+            position: relative;
+            display: block
+        }
+
+        .cnw input {
+            padding-right: 64px
+        }
+
+        #cb {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            margin-top: -3px;
+            transform: translateY(-50%)
+        }
+
+        #cb img {
+            height: 24px;
+            animation: zi .3s
+        }
+
+        .pls {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            margin-top: 6px
+        }
+
+        .pl {
+            height: 26px;
+            width: auto;
+            border: 1px solid var(--ln);
+            border-radius: 5px;
+            padding: 3px 8px;
+            background: #fff
+        }
+
+        @media(max-width:900px) {
+
+            .ig,
+            .cn2,
+            .hc {
+                grid-template-columns: 1fr
+            }
+
+            .in {
+                position: static
+            }
+
+            .ia {
+                padding: 24px 20px
+            }
+        }
+
+        .logo img {
+            height: 54px;
+            width: auto;
+            display: block;
+            transition: transform .4s
+        }
+
+        .logo:hover img {
+            transform: scale(1.06) rotate(-1deg)
+        }
+
+        .flg {
+            background: #fff;
+            border-radius: 14px;
+            padding: 12px 16px;
+            display: inline-block;
+            margin-bottom: 14px;
+            transition: transform .3s
+        }
+
+        .flg:hover {
+            transform: translateY(-3px) rotate(-1deg)
+        }
+
+        .flg img {
+            width: 190px;
+            display: block
+        }
+
+        .pro {
+            background: linear-gradient(120deg, #2B0A5E, #4E0F9E 60%, #7A3FE0);
+            color: #fff
+        }
+
+        .pro h2,
+        .pro p {
+            color: #fff
+        }
+
+        .pro p {
+            opacity: .92
+        }
+
+        .bn {
+            display: block;
+            border-radius: 18px;
+            overflow: hidden;
+            margin-bottom: 22px;
+            position: relative;
+            box-shadow: 0 10px 30px rgba(78, 15, 158, .16)
+        }
+
+        .bn img {
+            width: 100%;
+            aspect-ratio: 2/1;
+            object-fit: cover;
+            display: block;
+            transition: transform 1.2s
+        }
+
+        .bn:hover img {
+            transform: scale(1.04)
+        }
+
+        .bn.h {
+            margin: 0
+        }
+
+        .bn.h img {
+            aspect-ratio: 2.6/1;
+            object-position: center 40%
+        }
+
+        .bn:after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -60%;
+            width: 40%;
+            height: 100%;
+            background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .45), transparent);
+            transform: skewX(-20deg);
+            animation: shn 1.6s .5s 1 both
+        }
+
+        @keyframes shn {
+            to {
+                left: 140%
+            }
+        }
+
+        .lh {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin: 6px 0 18px
+        }
+
+        .lh h1 {
+            font-size: 30px
+        }
+
+        main {
+            animation: pgin .5s
+        }
+
+        @keyframes pgin {
+            from {
+                opacity: 0;
+                transform: translateY(10px)
+            }
+        }
+
+        #sp {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            width: 0;
+            background: linear-gradient(90deg, var(--p2), var(--pk));
+            z-index: 70;
+            transition: width .1s
+        }
+
+        #tp {
+            position: fixed;
+            right: 20px;
+            bottom: 24px;
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            background: var(--p);
+            color: #fff;
+            border: 0;
+            z-index: 35;
+            display: grid;
+            place-items: center;
+            transform: translateY(100px);
+            transition: .4s;
+            box-shadow: 0 8px 20px rgba(78, 15, 158, .35)
+        }
+
+        #tp.on {
+            transform: none;
+            animation: bob2 2.4s 1s infinite
+        }
+
+        #tp svg {
+            transform: rotate(-90deg)
+        }
+
+        #tp:hover {
+            background: var(--pk)
+        }
+
+        @keyframes bob2 {
+            50% {
+                translate: 0 -5px
+            }
+        }
+
+        .gr>.pc {
+            animation: cu .6s backwards
+        }
+
+        .gr>.pc:nth-child(2) {
+            animation-delay: .07s
+        }
+
+        .gr>.pc:nth-child(3) {
+            animation-delay: .14s
+        }
+
+        .gr>.pc:nth-child(4) {
+            animation-delay: .21s
+        }
+
+        .gr>.pc:nth-child(5) {
+            animation-delay: .1s
+        }
+
+        .gr>.pc:nth-child(6) {
+            animation-delay: .17s
+        }
+
+        .gr>.pc:nth-child(7) {
+            animation-delay: .24s
+        }
+
+        .gr>.pc:nth-child(8) {
+            animation-delay: .31s
+        }
+
+        @keyframes cu {
+            from {
+                opacity: 0;
+                transform: translateY(22px) scale(.97)
+            }
+        }
+
+        .sh h2:after {
+            content: "";
+            display: block;
+            height: 3px;
+            width: 56px;
+            background: var(--pk);
+            margin-top: 8px;
+            border-radius: 2px;
+            animation: ul .9s .3s backwards
+        }
+
+        @keyframes ul {
+            from {
+                width: 0
+            }
+        }
+
+        .hero .tag,
+        .hero h1,
+        .hero p,
+        .hero .btn {
+            animation: hin .8s backwards
+        }
+
+        .hero .tag {
+            animation-delay: .05s
+        }
+
+        .hero h1 {
+            animation-delay: .15s
+        }
+
+        .hero p {
+            animation-delay: .3s
+        }
+
+        .hero .btn {
+            animation-delay: .45s
+        }
+
+        @keyframes hin {
+            from {
+                opacity: 0;
+                transform: translateY(24px)
+            }
+        }
+
+        .sp {
+            position: absolute;
+            width: 7px;
+            height: 7px;
+            background: #fff;
+            border-radius: 50%;
+            opacity: 0;
+            animation: tw 4s infinite;
+            box-shadow: 0 0 12px 3px rgba(255, 255, 255, .6)
+        }
+
+        @keyframes tw {
+
+            0%,
+            100% {
+                opacity: 0;
+                transform: scale(.3)
+            }
+
+            50% {
+                opacity: .9;
+                transform: scale(1.3)
+            }
+        }
+
+        .hs:before {
+            content: "";
+            position: absolute;
+            width: 360px;
+            height: 360px;
+            border: 2px dashed rgba(255, 255, 255, .3);
+            border-radius: 50%;
+            left: calc(50% - 180px);
+            top: 40px;
+            animation: rot 32s linear infinite
+        }
+
+        @keyframes rot {
+            to {
+                transform: rotate(360deg)
+            }
+        }
+
+        .btn .rp {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, .5);
+            transform: scale(0);
+            animation: rip .6s linear;
+            pointer-events: none
+        }
+
+        @keyframes rip {
+            to {
+                transform: scale(4);
+                opacity: 0
+            }
+        }
+
+        .ib:hover svg {
+            animation: wg .5s
+        }
+
+        .ib.shake svg {
+            animation: wg .6s 2
+        }
+
+        @keyframes wg {
+            25% {
+                transform: rotate(-14deg)
+            }
+
+            75% {
+                transform: rotate(14deg)
+            }
+        }
+
+        .fy {
+            position: fixed;
+            z-index: 80;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: var(--pk);
+            color: #fff;
+            display: grid;
+            place-items: center;
+            pointer-events: none;
+            box-shadow: 0 6px 18px rgba(228, 19, 124, .5)
+        }
+
+        .fy svg {
+            width: 18px;
+            height: 18px
+        }
+
+        .bd span.s {
+            animation: pl2 2s infinite
+        }
+
+        @keyframes pl2 {
+            50% {
+                filter: brightness(1.3)
+            }
+        }
+
+        .pc .im {
+            position: relative
+        }
+
+        .pc .im .h2 {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            transition: opacity .5s
+        }
+
+        .pc:hover .im .h2 {
+            opacity: 1
+        }
+
+        .pc .t,
+        .pc .pr {
+            transition: .3s
+        }
+
+        .pc:hover .t {
+            color: var(--p)
+        }
+
+        .pc:hover .pr {
+            transform: translateX(4px)
+        }
+
+        .ct h3 {
+            transition: color .3s
+        }
+
+        .ct:hover h3 {
+            color: var(--p)
+        }
+
+        nav a {
+            transition: color .2s, transform .2s
+        }
+
+        nav a:hover {
+            color: var(--p);
+            transform: translateY(-1px)
+        }
+
+        #ann:hover div {
+            animation-play-state: paused
+        }
+
+        .tr svg {
+            animation: flt 3.6s ease-in-out infinite
+        }
+
+        .tr div:nth-child(2) svg {
+            animation-delay: .4s
+        }
+
+        .tr div:nth-child(3) svg {
+            animation-delay: .8s
+        }
+
+        .tr div:nth-child(4) svg {
+            animation-delay: 1.2s
+        }
+
+        @keyframes flt {
+            50% {
+                translate: 0 -4px
+            }
+        }
+
+        .rv .st svg {
+            animation: tw2 2.6s infinite
+        }
+
+        .rv .st svg:nth-child(2) {
+            animation-delay: .15s
+        }
+
+        .rv .st svg:nth-child(3) {
+            animation-delay: .3s
+        }
+
+        .rv .st svg:nth-child(4) {
+            animation-delay: .45s
+        }
+
+        .rv .st svg:nth-child(5) {
+            animation-delay: .6s
+        }
+
+        @keyframes tw2 {
+
+            40%,
+            100% {
+                transform: none
+            }
+
+            20% {
+                transform: scale(1.3) rotate(14deg)
+            }
+        }
+
+        .nl .btn {
+            animation: pl 2.6s infinite
+        }
+
+        .fb i {
+            animation: bw .9s
+        }
+
+        @keyframes bw {
+            from {
+                width: 0
+            }
+        }
+
+        .ln {
+            animation: cu .45s backwards
+        }
+
+        footer a {
+            transition: .25s
+        }
+
+        footer .pb {
+            transition: transform .25s
+        }
+
+        footer .pb:hover {
+            transform: translateY(-3px)
+        }
+
+        @media(max-width:900px) {
+
+            .bn img,
+            .bn.h img {
+                aspect-ratio: 16/9
+            }
+
+            .logo img {
+                height: 44px
+            }
+
+            .lh h1 {
+                font-size: 24px
+            }
+        }
+
+        .bn.h {
+            max-width: 1000px;
+            margin: 0 auto
+        }
+
+        .bn.h img {
+            aspect-ratio: 16/9;
+            object-position: center
+        }
+
+        .ms {
+            display: none
+        }
+
+        @media(hover:none) {
+            .wb {
+                transform: scale(1)
+            }
+
+            .pc:hover {
+                transform: none
+            }
+        }
+
+        @media(max-width:900px) {
+            .hd {
+                flex-wrap: wrap;
+                height: auto;
+                min-height: 60px;
+                gap: 6px 12px;
+                padding-top: 6px;
+                padding-bottom: 6px
+            }
+
+            .ms {
+                display: grid
+            }
+
+            .ics {
+                gap: 0
+            }
+
+            header.so .sb {
+                display: block;
+                order: 3;
+                flex-basis: 100%;
+                max-width: none;
+                animation: zi .3s
+            }
+
+            .sb input {
+                padding: 12px 48px 12px 18px;
+                font-size: 16px
+            }
+
+            nav .w {
+                justify-content: flex-start;
+                padding: 0 8px
+            }
+
+            nav a {
+                padding: 12px 12px;
+                font-size: 13.5px
+            }
+
+            nav a:after {
+                left: 12px;
+                right: 12px
+            }
+
+            .hero .w {
+                min-height: 0;
+                padding-top: 34px;
+                padding-bottom: 10px;
+                gap: 6px
+            }
+
+            .hero p {
+                font-size: 16px;
+                margin-bottom: 22px
+            }
+
+            .hero .btn {
+                width: 100%;
+                margin: 0 0 10px !important
+            }
+
+            .hs {
+                height: 250px
+            }
+
+            .hs .pc {
+                width: 108px !important
+            }
+
+            .hs .pc:nth-child(1) {
+                left: 0;
+                top: 46px
+            }
+
+            .hs .pc:nth-child(2) {
+                left: calc(50% - 64px);
+                top: 0;
+                width: 128px !important
+            }
+
+            .hs .pc:nth-child(3) {
+                right: 0;
+                top: 56px
+            }
+
+            .hs:before {
+                width: 250px;
+                height: 250px;
+                left: calc(50% - 125px);
+                top: 0
+            }
+
+            section {
+                padding: 36px 0
+            }
+
+            .sh h2 {
+                font-size: 24px
+            }
+
+            .tr div {
+                padding: 12px 4px;
+                gap: 8px
+            }
+
+            .tr svg {
+                width: 26px;
+                height: 26px
+            }
+
+            .tr b {
+                font-size: 12.5px
+            }
+
+            .tr small {
+                font-size: 11.5px
+            }
+
+            .cats {
+                grid-template-columns: 1fr 1fr;
+                gap: 12px
+            }
+
+            .ct .im {
+                aspect-ratio: 4/3
+            }
+
+            .ct small,
+            .ct .ar {
+                display: none
+            }
+
+            .ct h3 {
+                font-size: 15px
+            }
+
+            .ct div.t {
+                padding: 10px 12px
+            }
+
+            .gr {
+                gap: 12px
+            }
+
+            .pc .t {
+                font-size: 13.5px;
+                padding: 4px 10px 0
+            }
+
+            .rt {
+                padding: 2px 10px;
+                font-size: 11px
+            }
+
+            .pr {
+                padding: 4px 10px 14px;
+                font-size: 15px
+            }
+
+            .bd {
+                padding: 26px 10px 0;
+                font-size: 10px
+            }
+
+            .qb {
+                width: 38px;
+                height: 38px;
+                right: 8px;
+                bottom: -19px
+            }
+
+            .pro {
+                padding: 28px 22px 0;
+                gap: 18px
+            }
+
+            .pro .im img {
+                height: 220px
+            }
+
+            .pro h2 {
+                font-size: 26px
+            }
+
+            .bn.h {
+                border-radius: 12px
+            }
+
+            .lh {
+                flex-wrap: wrap
+            }
+
+            .pg {
+                padding: 18px 0 40px
+            }
+
+            .pd {
+                gap: 22px
+            }
+
+            .pd h1 {
+                font-size: 25px
+            }
+
+            .big {
+                font-size: 27px
+            }
+
+            .fl {
+                flex-wrap: nowrap;
+                overflow-x: auto;
+                justify-content: flex-start;
+                padding-bottom: 6px;
+                scrollbar-width: none
+            }
+
+            .fl button,
+            .fl select {
+                flex: none;
+                white-space: nowrap
+            }
+
+            .cd {
+                padding: 18px
+            }
+
+            .g2:not(.keep) {
+                grid-template-columns: 1fr
+            }
+
+            .cg {
+                gap: 14px
+            }
+
+            .in {
+                display: flex;
+                overflow-x: auto;
+                gap: 6px;
+                padding: 8px;
+                scrollbar-width: none
+            }
+
+            .in h5 {
+                display: none
+            }
+
+            .in a {
+                white-space: nowrap;
+                flex: none
+            }
+
+            .ia {
+                overflow-x: auto
+            }
+
+            .ia h1 {
+                font-size: 27px
+            }
+
+            .ia table {
+                font-size: 13px
+            }
+
+            footer .f>div:first-child {
+                grid-column: 1/-1
+            }
+
+            .pay .pb {
+                height: 30px;
+                padding: 0 9px
+            }
+
+            .pay .pb img {
+                height: 19px
+            }
+
+            .nl form {
+                padding: 0 4px
+            }
+
+            #tp {
+                right: 14px;
+                bottom: 16px;
+                width: 42px;
+                height: 42px
+            }
+
+            #dr .hh {
+                padding: 16px
+            }
+        }
+
+        @media(max-width:380px) {
+            .hero h1 {
+                font-size: 34px
+            }
+
+            .logo img {
+                height: 40px
+            }
+
+            .gr {
+                gap: 8px
+            }
+        }
+
+        .hm {
+            display: none;
+            width: 42px;
+            height: 42px;
+            border: 0;
+            background: none;
+            padding: 0;
+            position: relative;
+            flex: none;
+            margin-left: -10px
+        }
+
+        .hm span {
+            position: absolute;
+            left: 10px;
+            right: 10px;
+            height: 2.5px;
+            background: var(--p);
+            border-radius: 2px;
+            transition: .3s
+        }
+
+        .hm span:nth-child(1) {
+            top: 14px
+        }
+
+        .hm span:nth-child(2) {
+            top: 20px;
+            right: 16px
+        }
+
+        .hm span:nth-child(3) {
+            top: 26px
+        }
+
+        .hm:hover span:nth-child(2) {
+            right: 10px
+        }
+
+        #mm {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: min(330px, 86vw);
+            background: #fff;
+            z-index: 50;
+            transform: translateX(-105%);
+            transition: transform .4s cubic-bezier(.2, .8, .2, 1);
+            display: flex;
+            flex-direction: column;
+            box-shadow: 8px 0 30px rgba(30, 21, 53, .2)
+        }
+
+        #mm.on {
+            transform: none
+        }
+
+        #mm .hh {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 16px;
+            border-bottom: 1px solid var(--ln)
+        }
+
+        #mm .logo img {
+            height: 44px
+        }
+
+        .ml {
+            overflow: auto;
+            padding-bottom: 30px
+        }
+
+        .ml h5 {
+            margin: 18px 22px 6px;
+            font-size: 11px;
+            letter-spacing: .08em;
+            color: var(--mu);
+            text-transform: uppercase
+        }
+
+        .ml a {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 11px 22px;
+            font-weight: 600;
+            opacity: 0;
+            transform: translateX(-16px)
+        }
+
+        #mm.on .ml a {
+            opacity: 1;
+            transform: none;
+            transition: opacity .4s, transform .4s, background .2s;
+            transition-delay: calc(var(--i)*35ms)
+        }
+
+        .ml a:hover,
+        .ml a.on {
+            background: var(--pl);
+            color: var(--p)
+        }
+
+        .ml a.of {
+            color: var(--pk)
+        }
+
+        .ml a.sm {
+            font-weight: 500;
+            padding: 9px 22px;
+            font-size: 14px
+        }
+
+        .ml svg {
+            width: 16px;
+            height: 16px;
+            color: var(--mu)
+        }
+
+        .mi2 {
+            display: flex;
+            align-items: center;
+            gap: 12px
+        }
+
+        .mi2 img,
+        .ai {
+            width: 44px;
+            height: 44px;
+            border-radius: 10px;
+            object-fit: cover
+        }
+
+        .ai {
+            display: grid;
+            place-items: center;
+            background: var(--p);
+            color: #fff
+        }
+
+        .ai svg {
+            color: #fff;
+            width: 20px;
+            height: 20px
+        }
+
+        @media(max-width:900px) {
+            .hm {
+                display: block
+            }
+
+            nav {
+                display: none
+            }
+
+            .logo img {
+                height: 42px
+            }
+        }
+
+        .pd .mi {
+            aspect-ratio: 4/5
+        }
+
+        .th {
+            overflow-x: auto;
+            scrollbar-width: none
+        }
+
+        .th button {
+            flex: none
+        }
+
+        .pc .im img,
+        .pc .im svg {
+            object-position: center 30%
+        }
+
+        @media(max-width:600px) {
+            body {
+                font-size: 14px
+            }
+
+            .w {
+                padding: 0 14px
+            }
+
+            #ann {
+                font-size: 11px;
+                padding: 6px 0
+            }
+
+            .hd {
+                gap: 2px 6px
+            }
+
+            .logo img {
+                height: 34px
+            }
+
+            .ib {
+                padding: 8px 7px
+            }
+
+            .hm {
+                margin-left: -10px
+            }
+
+            .sb input {
+                padding: 10px 44px 10px 14px;
+                font-size: 16px;
+                border-radius: 8px
+            }
+
+            .sb svg {
+                top: 10px;
+                right: 12px
+            }
+
+            .btn {
+                padding: 9px 18px;
+                font-size: 13.5px;
+                border-radius: 8px;
+                border-width: 1.5px;
+                gap: 6px
+            }
+
+            .btn:hover {
+                transform: none;
+                box-shadow: none
+            }
+
+            .hero .bl,
+            .sp {
+                display: none
+            }
+
+            .hero .w {
+                padding-top: 22px;
+                padding-bottom: 20px;
+                gap: 16px
+            }
+
+            .hero h1 {
+                font-size: 27px;
+                margin-bottom: 10px;
+                line-height: 1.15
+            }
+
+            .hero p {
+                font-size: 14px;
+                margin-bottom: 14px
+            }
+
+            .tag {
+                font-size: 11px;
+                padding: 4px 12px;
+                margin-bottom: 10px
+            }
+
+            .hero .btn {
+                width: auto;
+                display: inline-flex;
+                margin: 0 8px 0 0 !important
+            }
+
+            .hs {
+                height: auto;
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 8px
+            }
+
+            .hs:before {
+                display: none
+            }
+
+            .hs .pc {
+                position: static;
+                width: auto !important;
+                transform: none !important;
+                animation: none;
+                margin: 0;
+                border-radius: 8px;
+                box-shadow: none
+            }
+
+            .hs .pc .im {
+                aspect-ratio: 1;
+                border-radius: 8px !important
+            }
+
+            section {
+                padding: 26px 0
+            }
+
+            .sh {
+                margin-bottom: 14px
+            }
+
+            .sh h2 {
+                font-size: 20px
+            }
+
+            .sh a {
+                font-size: 13px
+            }
+
+            .sh h2:after {
+                width: 36px;
+                height: 2px;
+                margin-top: 5px
+            }
+
+            .tr div {
+                padding: 10px 2px;
+                gap: 6px
+            }
+
+            .tr svg {
+                width: 22px;
+                height: 22px
+            }
+
+            .tr b {
+                font-size: 11.5px;
+                line-height: 1.25
+            }
+
+            .tr small {
+                font-size: 10.5px;
+                line-height: 1.25
+            }
+
+            .cats {
+                gap: 10px
+            }
+
+            .ct {
+                border-radius: 8px
+            }
+
+            .ct .im {
+                aspect-ratio: 3/2
+            }
+
+            .ct h3 {
+                font-size: 13.5px;
+                font-family: 'Plus Jakarta Sans', sans-serif;
+                font-weight: 700
+            }
+
+            .ct div.t {
+                padding: 8px 10px
+            }
+
+            .gr {
+                gap: 10px
+            }
+
+            .pc {
+                border-radius: 8px
+            }
+
+            .pc .im {
+                border-radius: 8px 8px 0 0
+            }
+
+            .pc .t {
+                font-size: 12.5px;
+                line-height: 1.3;
+                padding: 22px 8px 0
+            }
+
+            .pr {
+                font-size: 14px;
+                padding: 3px 8px 10px
+            }
+
+            .pr s {
+                font-size: 12px
+            }
+
+            .rt {
+                padding: 1px 8px;
+                font-size: 10.5px
+            }
+
+            .pc .bd {
+                position: absolute;
+                top: 7px;
+                left: 7px;
+                padding: 0;
+                font-size: 9.5px;
+                z-index: 2
+            }
+
+            .bd span {
+                padding: 2px 6px;
+                border-radius: 3px
+            }
+
+            .wb {
+                left: auto;
+                right: 6px;
+                top: 6px;
+                width: 28px;
+                height: 28px
+            }
+
+            .wb svg {
+                width: 16px;
+                height: 16px
+            }
+
+            .qb {
+                width: 34px;
+                height: 34px;
+                right: 6px;
+                bottom: -17px;
+                border-width: 2px
+            }
+
+            .qb svg {
+                width: 16px;
+                height: 16px
+            }
+
+            .pro {
+                border-radius: 10px;
+                padding: 20px 16px 0;
+                gap: 14px
+            }
+
+            .pro h2 {
+                font-size: 21px;
+                margin: 8px 0
+            }
+
+            .pro p {
+                font-size: 13.5px
+            }
+
+            .pro .im img {
+                height: 150px
+            }
+
+            .bn,
+            .bn.h {
+                border-radius: 8px;
+                margin-bottom: 12px
+            }
+
+            .lh {
+                margin: 4px 0 12px
+            }
+
+            .lh h1 {
+                font-size: 19px
+            }
+
+            .bc {
+                font-size: 12px;
+                margin-bottom: 10px
+            }
+
+            .ph h1 {
+                font-size: 23px
+            }
+
+            .ph {
+                margin-bottom: 16px
+            }
+
+            .fl {
+                gap: 6px;
+                margin-bottom: 14px
+            }
+
+            .fl button,
+            .fl select {
+                padding: 6px 13px;
+                font-size: 12.5px
+            }
+
+            .pd .mi {
+                aspect-ratio: 1;
+                border-radius: 10px
+            }
+
+            .th {
+                gap: 6px
+            }
+
+            .th button {
+                width: 54px;
+                height: 54px;
+                border-radius: 8px
+            }
+
+            .pd h1 {
+                font-size: 19px
+            }
+
+            .big {
+                font-size: 21px;
+                margin: 8px 0 2px
+            }
+
+            .sv {
+                font-size: 12.5px
+            }
+
+            .pd div[style*="gap:12px"] {
+                gap: 8px !important;
+                margin: 14px 0 !important
+            }
+
+            .q button {
+                width: 32px;
+                height: 32px
+            }
+
+            .pd .btn.o {
+                padding: 9px 12px !important
+            }
+
+            .bx {
+                padding: 2px 12px;
+                border-radius: 10px;
+                margin: 12px 0
+            }
+
+            .bx div {
+                padding: 10px 0;
+                gap: 10px;
+                font-size: 13px
+            }
+
+            .bx svg {
+                width: 20px;
+                height: 20px
+            }
+
+            details {
+                padding: 12px 14px;
+                border-radius: 8px
+            }
+
+            summary {
+                font-size: 14px
+            }
+
+            details p {
+                font-size: 13.5px
+            }
+
+            .rv {
+                gap: 10px
+            }
+
+            .rv div {
+                padding: 14px;
+                border-radius: 8px;
+                font-size: 13.5px
+            }
+
+            .nl h2 {
+                font-size: 21px
+            }
+
+            .nl input {
+                padding: 10px 14px;
+                border-radius: 8px
+            }
+
+            .nl p {
+                font-size: 13.5px
+            }
+
+            footer {
+                padding: 28px 0 14px;
+                font-size: 13px
+            }
+
+            .flg {
+                border-radius: 8px;
+                padding: 10px 12px
+            }
+
+            .flg img {
+                width: 140px
+            }
+
+            footer h4 {
+                font-size: 14px
+            }
+
+            .cd {
+                padding: 14px;
+                border-radius: 10px;
+                margin-bottom: 12px
+            }
+
+            .cd h2 {
+                font-size: 17px;
+                margin-bottom: 10px
+            }
+
+            .cd input,
+            .ia input,
+            .ia textarea {
+                padding: 10px 12px;
+                font-size: 16px;
+                border-radius: 8px
+            }
+
+            .cd label {
+                font-size: 12.5px;
+                margin-bottom: 10px
+            }
+
+            .ia {
+                padding: 16px;
+                border-radius: 10px
+            }
+
+            .ia h1 {
+                font-size: 22px
+            }
+
+            .ia h2 {
+                font-size: 17px;
+                margin-top: 18px
+            }
+
+            .ia .lead {
+                font-size: 14.5px
+            }
+
+            .hc a {
+                padding: 14px;
+                border-radius: 8px
+            }
+
+            .in a {
+                padding: 7px 12px;
+                font-size: 13px
+            }
+
+            #dr {
+                width: 100%
+            }
+
+            .ln {
+                grid-template-columns: 58px 1fr auto;
+                gap: 10px;
+                padding: 10px 0
+            }
+
+            .ln .im {
+                width: 58px;
+                height: 58px;
+                border-radius: 6px
+            }
+
+            .ln b {
+                font-size: 13px !important
+            }
+
+            #dr .hh h3 {
+                font-size: 18px
+            }
+
+            .ml a {
+                padding: 10px 18px
+            }
+
+            .mi2 img,
+            .ai {
+                width: 36px;
+                height: 36px;
+                border-radius: 8px
+            }
+
+            #ts {
+                font-size: 13px;
+                padding: 10px 18px;
+                max-width: 90vw;
+                text-align: center
+            }
+
+            #tp {
+                width: 38px;
+                height: 38px;
+                right: 12px;
+                bottom: 12px
+            }
+
+            .ok {
+                padding: 34px 16px;
+                border-radius: 10px
+            }
+
+            .ok .ck {
+                width: 60px;
+                height: 60px
+            }
+
+            .ok h2 {
+                font-size: 22px
+            }
+        }
+
+        @media(max-width:380px) {
+            .hero h1 {
+                font-size: 25px
+            }
+
+            .hs {
+                gap: 6px
+            }
+
+            .pc .t {
+                font-size: 12px
+            }
+
+            .ib {
+                padding: 8px 5px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <svg width="0" height="0" style="position:absolute">
+        <defs>
+            <symbol id="s" viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="7" />
+                <path d="M20 20l-4-4" />
+            </symbol>
+            <symbol id="u" viewBox="0 0 24 24">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 21c1-5 15-5 16 0" />
+            </symbol>
+            <symbol id="b" viewBox="0 0 24 24">
+                <path d="M5 8h14l-1 12H6zM9 8V6a3 3 0 016 0v2" />
+            </symbol>
+            <symbol id="h" viewBox="0 0 24 24">
+                <path d="M12 20s-8-5-8-11a4.5 4.5 0 018-2.5A4.5 4.5 0 0120 9c0 6-8 11-8 11z" />
+            </symbol>
+            <symbol id="tk" viewBox="0 0 24 24">
+                <path d="M2 6h12v10H2zM14 9h4l3 3v4h-7" />
+                <circle cx="6" cy="18" r="2" />
+                <circle cx="17" cy="18" r="2" />
+            </symbol>
+            <symbol id="rt" viewBox="0 0 24 24">
+                <path d="M3 12a9 9 0 109-9M3 4v5h5" />
+            </symbol>
+            <symbol id="sh" viewBox="0 0 24 24">
+                <path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z" />
+                <path d="M8.5 12l2.5 2.5 4.5-5" />
+            </symbol>
+            <symbol id="hs" viewBox="0 0 24 24">
+                <path d="M4 14v-2a8 8 0 0116 0v2M4 14h3v5H4zM17 14h3v5h-3zM20 19c0 2-3 2-6 2" />
+            </symbol>
+            <symbol id="st" viewBox="0 0 24 24">
+                <path d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 7L12 17.600 5.700 21l1.500-7L2 9.300l7-.8z" />
+            </symbol>
+            <symbol id="ch" viewBox="0 0 24 24">
+                <path d="M9 5l7 7-7 7" />
+            </symbol>
+            <symbol id="x" viewBox="0 0 24 24">
+                <path d="M5 5l14 14M19 5L5 19" />
+            </symbol>
+            <symbol id="ck" viewBox="0 0 24 24">
+                <path d="M4 12l5 5 11-11" />
+            </symbol>
+        </defs>
+    </svg>
+    <div id="ann">
+        <div></div>
+    </div>
+    <header>
+        <div class="w hd"><button class="hm" id="hm" aria-label="Open menu" aria-expanded="false"
+                onclick="mm(1)"><span></span><span></span><span></span></button><a href="#" class="logo"
+                aria-label="Valevoir home"><img src="img/logo-main.png" alt="Valevoir"></a>
+            <form class="sb"
+                onsubmit="event.preventDefault();document.querySelector('header').classList.remove('so');location.hash='s-'+encodeURIComponent(this.q.value)">
+                <input name="q" placeholder="Search kitchen, baking, laundry…" aria-label="Search"
+                    autocomplete="off"><svg class="i">
+                    <use href="#s" />
+                </svg></form>
+            <div class="ics"><button class="ib ms" aria-label="Search"
+                    onclick="const h=document.querySelector('header');h.classList.toggle('so');if(h.classList.contains('so'))document.querySelector('.sb input').focus()"><svg
+                        class="i">
+                        <use href="#s" />
+                    </svg><small>Search</small></button><button class="ib" onclick="location.hash='wishlist'"
+                    aria-label="Saved"><svg class="i">
+                        <use href="#h" />
+                    </svg><small>Saved</small><span class="bg" id="wc">0</span></button><button class="ib"
+                    onclick="dr(1)" aria-label="Basket"><svg class="i">
+                        <use href="#b" />
+                    </svg><small>Basket</small><span class="bg" id="bc">0</span></button></div>
+        </div>
+        <nav>
+            <div class="w" id="nv"></div>
+        </nav>
+    </header>
+    <main id="app"></main>
+    <footer>
+        <div class="w">
+            <div class="f">
+                <div>
+                    <div class="flg"><img src="img/logo-footer.png" alt="Valevoir, Home Accessories Mart"></div>
+                    <p>Quality kitchen, laundry and home essentials at prices you’ll love. Designed for everyday life.
+                    </p>
+                </div>
+                <div>
+                    <h4><a href="#help" style="padding:0">Help</a></h4><a href="#faqs">FAQs</a><a
+                        href="#delivery">Delivery</a><a href="#returns">Returns & refunds</a><a href="#contact">Contact
+                        us</a>
+                </div>
+                <div>
+                    <h4>About</h4><a href="#about">About us</a><a href="#careers">Careers</a><a
+                        href="#guarantee">Guarantee</a>
+                </div>
+                <div>
+                    <h4>Legal</h4><a href="#terms">Terms of service</a><a href="#privacy">Privacy policy</a><a
+                        href="#cookies">Cookies policy</a>
+                </div>
+            </div>
+            <div class="pay"><span class="pb"><img src="img/pay-visa.png" alt="Visa"></span><span class="pb"><img
+                        src="img/pay-mc.png" alt="Mastercard"></span><span class="pb"><img src="img/pay-amex.png"
+                        alt="American Express"></span><span class="pb"><img src="img/pay-apple.png"
+                        alt="Apple Pay"></span><span
+                    style="margin-left:auto;background:none;color:#9d93b8;font-style:normal;font-weight:400">© 2026
+                    Valevoir. All rights reserved.</span></div>
+        </div>
+    </footer>
+    <aside id="mm" aria-label="Menu">
+        <div class="hh"><a href="#" class="logo" aria-label="Valevoir home"><img src="img/logo-main.png"
+                    alt="Valevoir"></a><button class="ib" onclick="mm(0)" aria-label="Close menu"><svg class="i">
+                    <use href="#x" />
+                </svg></button></div>
+        <div class="ml" id="ml"></div>
+    </aside>
+    <div id="sp"></div><button id="tp" aria-label="Back to top"><svg class="i">
+            <use href="#ch" />
+        </svg></button>
+    <div id="ov" onclick="dr(0);mm(0)"></div>
+    <aside id="dr" aria-label="Basket"></aside>
+    <div id="ts" role="status"></div>
+    <script>
+        const CFG = { free: 40, del: 3.99 };
+        let C = [['new', 'New Arrivals', 'Fresh products, just landed', '#7A3FE0', '#E4137C'], ['cook', 'Cooking & Dining', 'Everything for the table and hob', '#4E0F9E', '#B07BFF'], ['bake', 'Baking', 'Tools for bakers of every level', '#E4137C', '#F7A8D0'], ['laundry', 'Laundry', 'Drying, ironing and care', '#3A2FA0', '#8FA8FF'], ['store', 'Storage & Home', 'Tidy, organised homes', '#2C8C7E', '#A6E3D6'], ['elec', 'Electricals', 'Smart helpers for busy homes', '#1E1535', '#7A3FE0']];
+        const CI = ['table', 'cook-life', 'bake-wide', 'laundry-room', 'store-cat', 'elec-cat'], HH = ['new', 'cook', 'bake', 'laundry', 'store', 'elec'], BNH = ['bn-new', 'bn-cook', 'bn-bake', 'bn-laundry', 'bn-storage', 'bn-elec'], bnr = i => C[i] && C[i][0] == HH[i] ? BNH[i] : '';
+        const FEAT = ['air-fryer', 'stand-mixer', 'heated-airer', 'mini-fridge'];
+        const SPK = Array.from({ length: 10 }, (_, i) => `<i class="sp" style="left:${(i * 37 + 8) % 92}%;top:${(i * 53 + 10) % 85}%;animation-delay:${i * .45}s"></i>`).join('');
+        const R = [ // id,cats,name,price,was,images,rating,reviews,badge,description
+            ['air-fryer', [0, 1], 'Dual Zone Digital Air Fryer with Independent Cooking Compartments', 119.99, 0, ['air-fryer-1', 'air-fryer-2', 'air-fryer-3', 'air-fryer-4'], 0, 0, 'New', 'Cook two different foods at the same time, each with its own temperature and timer, then sync them to finish together. A digital display and handy presets make weeknight meals quick, with far less oil than deep frying.'],
+            ['milk-frother', [0, 1], '4-in-1 Automatic Electric Milk Frother and Hot Chocolate Maker', 44.99, 0, ['milk-frother-1', 'milk-frother-2', 'milk-frother-3', 'milk-frother-4'], 0, 0, 'New', 'Heat and froth milk or whip up rich hot chocolate at the touch of a button. Four functions in one jug: hot froth, cold froth, heating and stirring.'],
+            ['ice-maker', [1], 'Countertop Portable Nugget Ice Maker with Self-Cleaning Function', 159.99, 0, ['ice-maker-1', 'ice-maker-2', 'ice-maker-3', 'ice-maker-4'], 0, 0, '', 'Make soft, chewable nugget ice at home in minutes. Compact enough for the worktop, with a self-cleaning cycle that keeps it fresh and easy to look after.'],
+            ['air-liners', [1], 'Reusable Silicone Air Fryer Liners and Accessories Set', 14.99, 0, ['air-liners-1', 'air-liners-2', 'air-liners-3', 'air-liners-4'], 0, 0, '', 'A reusable alternative to disposable paper liners. The silicone set protects your basket, catches drips and crumbs, and wipes clean in seconds.'],
+            ['food-chopper', [1], 'Multi-Functional Electric Food Chopper and Vegetable Processor', 29.99, 0, ['food-chopper-1', 'food-chopper-2', 'food-chopper-3', 'food-chopper-4'], 0, 0, '', 'Chop, mince and puree vegetables, herbs and nuts in seconds. A powerful motor and sharp stainless steel blades save prep time, and the bowl is simple to clean.'],
+            ['glass-kettle', [1], 'Variable Temperature Glass Electric Kettle with LED Display', 39.99, 0, ['glass-kettle-1', 'glass-kettle-2', 'glass-kettle-3', 'glass-kettle-4'], 0, 0, '', 'A clear glass kettle with an LED display and variable temperature settings, so you can brew green tea, coffee and everything in between at just the right heat.'],
+            ['food-scale', [1], 'Rechargeable Digital Kitchen Food Scale with LCD Display', 17.99, 0, ['food-scale-1', 'food-scale-2', 'food-scale-3', 'food-scale-4'], 0, 0, '', 'Weigh ingredients accurately on a clear LCD display. Slim, rechargeable so there are no spare batteries to hunt for, and easy to wipe clean.'],
+            ['hand-blender', [1], '5-in-1 Electric Hand Blender and Immersion Mixing Set', 44.99, 0, ['hand-blender-1', 'hand-blender-2', 'hand-blender-3', 'hand-blender-4'], 0, 0, '', 'One motor with several attachments. Blend soups, whisk sauces, chop and mix straight in the pot or jug. Comfortable grip and detachable parts for easy cleaning.'],
+            ['salt-pepper', [1], 'Rechargeable Automatic Electric Salt and Pepper Grinder Set', 24.99, 0, ['salt-pepper-1', 'salt-pepper-2', 'salt-pepper-3', 'salt-pepper-4'], 0, 0, '', 'Rechargeable salt and pepper mills that grind with one hand at the touch of a button. Adjustable coarseness and a built-in light so you can see what you are seasoning.'],
+            ['sandwich-maker', [1], '3-in-1 Electric Sandwich Maker, Panini Press and Grill', 39.99, 0, ['sandwich-maker-1', 'sandwich-maker-2', 'sandwich-maker-3', 'sandwich-maker-4'], 0, 0, '', 'Toast sandwiches, press panini or grill meat and vegetables, all in one appliance. Non-stick plates, even heating and a compact design that stores upright.'],
+            ['proofing-basket', [2], 'Natural Rattan Sourdough Bread Proofing Basket and Baking Kit', 24.99, 0, ['proofing-basket-1', 'proofing-basket-2', 'proofing-basket-3', 'proofing-basket-4'], 0, 0, '', 'A natural rattan banneton to shape and proof sourdough, supplied as a kit to get you started. Gives loaves a classic ridged finish and helps dough keep its shape.'],
+            ['dutch-oven', [0, 2], 'Enameled Cast Iron Dutch Oven Bread Baking Pot with Lid', 79.99, 0, ['dutch-oven-1', 'dutch-oven-2', 'dutch-oven-3', 'dutch-oven-4'], 0, 0, 'New', 'An enamelled cast iron pot that traps steam for a crisp crust and soft crumb. Brilliant for no-knead bread, stews and slow-cooked casseroles, with a tight-fitting lid.'],
+            ['stand-mixer', [0, 2], '6-Speed Electric Stand Mixer with Stainless Steel Mixing Bowl', 99.99, 0, ['stand-mixer-1', 'stand-mixer-2', 'stand-mixer-3', 'stand-mixer-4'], 0, 0, 'New', 'Six speeds and a stainless steel mixing bowl take the effort out of cakes, bread dough and meringues. Mix hands-free while you prepare the rest of your ingredients.'],
+            ['baking-mat', [2], 'Non-Stick Silicone Pastry Baking Mat with Measurement Markings', 13.99, 0, ['baking-mat-1', 'baking-mat-2', 'baking-mat-3', 'baking-mat-4'], 0, 0, '', 'A reusable non-stick silicone mat with measurement markings for rolling pastry, pizza dough and biscuits. Replaces baking paper and wipes clean.'],
+            ['probe-thermometer', [2], 'Instant-Read Digital Food and Baking Probe Thermometer', 14.99, 0, ['probe-thermometer-1', 'probe-thermometer-2', 'probe-thermometer-3', 'probe-thermometer-4'], 0, 0, '', 'Get a reading in seconds. An instant-read digital probe for checking bread, caramel, roasts and sugar syrups so you can bake and cook with confidence.'],
+            ['cake-turntable', [2], 'Rotating Cake Decorating Turntable with Stainless Steel Scrapers', 27.99, 0, ['cake-turntable-1', 'cake-turntable-2', 'cake-turntable-3', 'cake-turntable-4'], 0, 0, '', 'Spins smoothly for even icing and decorating. Includes stainless steel scrapers to help you smooth buttercream and create clean, sharp edges.'],
+            ['rolling-pin', [2], 'Adjustable Stainless Steel Rolling Pin with Thickness Guide Rings', 19.99, 0, ['rolling-pin-1', 'rolling-pin-2', 'rolling-pin-3', 'rolling-pin-4'], 0, 0, '', 'Roll dough to exactly the thickness you need with adjustable guide rings. Smooth stainless steel for pastry, pasta, biscuits and pizza bases.'],
+            ['muffin-tray', [2], '12-Cup Non-Stick Silicone Muffin and Cupcake Baking Tray', 13.99, 0, ['muffin-tray-1', 'muffin-tray-2', 'muffin-tray-3', 'muffin-tray-4'], 0, 0, '', 'A 12-cup silicone tray for muffins, cupcakes and mini bakes. Flexible and non-stick for easy release, and simple to clean.'],
+            ['proofing-box', [2], 'Foldable Digital Dough Proofing and Fermentation Box', 109.99, 0, ['proofing-box-1', 'proofing-box-2', 'proofing-box-3', 'proofing-box-4'], 0, 0, '', 'A foldable digital proofing box that holds a steady, gentle warmth for dough, yoghurt and fermenting. Folds flat for storage when you are done.'],
+            ['flour-sifter', [2], 'Stainless Steel Fine Mesh Flour Sifter and Measuring Dispenser', 14.99, 0, ['flour-sifter-1', 'flour-sifter-2', 'flour-sifter-3', 'flour-sifter-4'], 0, 0, '', 'A fine mesh sifter with a measuring dispenser to aerate flour, icing sugar and cocoa without the mess. Stainless steel and easy to clean.'],
+            ['heated-airer', [0, 3], 'Foldable Electric Heated Clothes Airer with Winged Drying Racks', 89.99, 0, ['heated-airer-1', 'heated-airer-2', 'heated-airer-3', 'heated-airer-4'], 0, 0, 'New', 'Dry washing indoors for pennies. A foldable heated airer with winged racks gives plenty of space for towels, shirts and bedding, and folds away flat when not in use.'],
+            ['dehumidifier', [0, 3], 'Compact Portable Electric Dehumidifier with Humidity Display', 79.99, 0, ['dehumidifier-1', 'dehumidifier-2', 'dehumidifier-3', 'dehumidifier-4'], 0, 0, 'New', 'A compact electric dehumidifier with a humidity display. Helps reduce damp air and condensation, and makes indoor drying easier through the colder months.'],
+            ['laundry-hamper', [3], '3-Compartment Rolling Laundry Hamper with Removable Bags', 34.99, 0, ['laundry-hamper-1', 'laundry-hamper-2', 'laundry-hamper-3', 'laundry-hamper-4'], 0, 0, '', 'Sort whites, colours and delicates in one rolling hamper. Three compartments with removable bags make it easy to carry laundry to the machine.'],
+            ['fabric-shaver', [3], 'Rechargeable Electric Fabric Shaver and Lint Remover', 17.99, 0, ['fabric-shaver-1', 'fabric-shaver-2', 'fabric-shaver-3', 'fabric-shaver-4'], 0, 0, '', 'Bring tired jumpers, blankets and upholstery back to life. A rechargeable fabric shaver that removes bobbles and lint quickly and gently.'],
+            ['wm-brush', [3], 'Washing Machine Deep Cleaning Brush and Maintenance Kit', 12.99, 0, ['wm-brush-1', 'wm-brush-2', 'wm-brush-3', 'wm-brush-4'], 0, 0, '', 'Clean hard-to-reach areas around the drum, seals and detergent drawer with this brush and maintenance kit, to help keep your machine fresh.'],
+            ['vacuum-bags', [3], 'Reusable Vacuum Compression Storage Bags with Hand Pump', 17.99, 0, ['vacuum-bags-1', 'vacuum-bags-2', 'vacuum-bags-3', 'vacuum-bags-4'], 0, 0, '', 'Free up wardrobe, loft and suitcase space. Reusable vacuum bags with a hand pump, so no vacuum cleaner is needed to squeeze out the air.'],
+            ['drying-line', [3], 'Wall-Mounted Retractable Clothes Drying Line', 19.99, 0, ['drying-line-1', 'drying-line-2', 'drying-line-3', 'drying-line-4'], 0, 0, '', 'A wall-mounted retractable line that pulls out when you need it and tucks away when you do not. Handy for utility rooms, bathrooms and balconies.'],
+            ['garment-steamer', [3], 'Portable Handheld Garment Steamer with Foldable Handle', 34.99, 0, ['garment-steamer-1', 'garment-steamer-2', 'garment-steamer-3', 'garment-steamer-4'], 0, 0, '', 'A handheld garment steamer with a foldable handle that smooths creases from shirts, dresses and curtains in minutes. Compact for travel and storage.'],
+            ['pet-hair-brush', [3], 'Electric Pet Hair and Fabric Lint Remover Brush', 17.99, 0, ['pet-hair-brush-1', 'pet-hair-brush-2', 'pet-hair-brush-3', 'pet-hair-brush-4'], 0, 0, '', 'Lift pet hair and lint from sofas, bedding, clothes and car seats with an electric brush. Quick and easy, with no sticky rolls to replace.'],
+            ['wm-pads', [3], 'Heavy-Duty Silicone Anti-Vibration Washing Machine Pads', 12.99, 0, ['wm-pads-1', 'wm-pads-2', 'wm-pads-3', 'wm-pads-4'], 0, 0, '', 'Heavy-duty silicone pads that reduce vibration and noise and help stop your washing machine or tumble dryer from creeping across the floor.'],
+            ['undersink', [4], '2-Tier Under-Sink Pull-Out Kitchen Storage Organiser', 24.99, 0, ['undersink-1', 'undersink-2', 'undersink-3', 'undersink-4'], 0, 0, '', 'Make use of the awkward space under the sink. This 2-tier pull-out organiser slides out so cleaning products are easy to reach.'],
+            ['pantry-set', [4], 'Airtight Stackable Pantry Food Storage Container Set with Labels', 29.99, 0, ['pantry-set-1', 'pantry-set-2', 'pantry-set-3', 'pantry-set-4'], 0, 0, '', 'Keep dry foods fresh with airtight, stackable containers. Comes with labels so everything in the pantry is easy to find.'],
+            ['spice-rack', [4], 'Expandable Rotating Kitchen Spice Rack and Jar Organiser', 24.99, 0, ['spice-rack-1', 'spice-rack-2', 'spice-rack-3', 'spice-rack-4'], 0, 0, '', 'An expandable rotating spice rack that keeps your jars in one tidy spot. Spin to find what you need and adjust to fit your cupboard or worktop.'],
+            ['pan-organiser', [4], 'Adjustable Pull-Out Kitchen Cabinet Pot and Pan Organiser', 29.99, 0, ['pan-organiser-1', 'pan-organiser-2', 'pan-organiser-3', 'pan-organiser-4'], 0, 0, '', 'A pull-out organiser for pots, pans and lids with adjustable dividers. Everything stays visible and easy to reach.'],
+            ['over-door', [4], 'Over-the-Door Multi-Pocket Household Storage Organiser', 17.99, 0, ['over-door-1', 'over-door-2', 'over-door-3', 'over-door-4'], 0, 0, '', 'Turn the back of any door into extra storage. Multiple pockets hold cleaning supplies, toiletries, shoes and accessories, with no drilling needed.'],
+            ['lazy-susan', [4], '360-Degree Rotating Lazy Susan Kitchen and Pantry Organiser', 17.99, 0, ['lazy-susan-1', 'lazy-susan-2', 'lazy-susan-3', 'lazy-susan-4'], 0, 0, '', 'A 360-degree rotating organiser for the pantry, fridge or cupboard. Spin to reach everything at the back, with no more digging.'],
+            ['wardrobe-boxes', [4], 'Foldable Fabric Wardrobe Storage Boxes with Reinforced Lids', 19.99, 0, ['wardrobe-boxes-1', 'wardrobe-boxes-2', 'wardrobe-boxes-3', 'wardrobe-boxes-4'], 0, 0, '', 'Foldable fabric storage boxes with reinforced lids for jumpers, bedding and accessories. They fold flat when you are not using them.'],
+            ['slim-trolley', [0, 4], '3-Tier Slim Rolling Storage Trolley for Narrow Spaces', 29.99, 0, ['slim-trolley-1', 'slim-trolley-2', 'slim-trolley-3', 'slim-trolley-4'], 0, 0, 'New', 'A slim 3-tier rolling trolley that fits into gaps beside the fridge, washing machine or bed. Wheels make it easy to move wherever you need it.'],
+            ['cutlery-organiser', [4], 'Expandable Bamboo Kitchen Drawer Cutlery and Utensil Organiser', 19.99, 0, ['cutlery-organiser-1', 'cutlery-organiser-2', 'cutlery-organiser-3', 'cutlery-organiser-4'], 0, 0, '', 'An expandable bamboo organiser that fits most drawers. Keeps cutlery and utensils tidy and easy to find.'],
+            ['floating-shelves', [0, 4], 'Modern Wall-Mounted Floating Storage Shelves with Hidden Brackets', 29.99, 0, ['floating-shelves-1', 'floating-shelves-2', 'floating-shelves-3', 'floating-shelves-4'], 0, 0, 'New', 'Clean-lined wall shelves with hidden brackets for a floating look. Display books, plants and photos, or store everyday essentials.'],
+            ['mini-fridge', [0, 5], 'Compact 4-Litre Portable Mini Fridge for Bedroom, Office and Skincare', 59.99, 0, ['mini-fridge-1', 'mini-fridge-2', 'mini-fridge-3', 'mini-fridge-4'], 0, 0, 'New', 'A compact 4-litre mini fridge for the bedroom, office or skincare collection. Quiet, portable and ideal for keeping drinks and creams cool.'],
+            ['bt-speaker', [0, 5], 'Portable Waterproof Bluetooth Wireless Speaker with Deep Bass', 39.99, 0, ['bt-speaker-1', 'bt-speaker-2', 'bt-speaker-3', 'bt-speaker-4'], 0, 0, 'New', 'A portable waterproof Bluetooth speaker with deep bass. Take your music to the garden, kitchen or beach.'],
+            ['wakeup-light', [5], 'Sunrise Simulation Wake-Up Light Alarm Clock with Dimmable LED', 39.99, 0, ['wakeup-light-1', 'wakeup-light-2', 'wakeup-light-3', 'wakeup-light-4'], 0, 0, '', 'Wake up gently with a sunrise simulation that brightens gradually. A dimmable LED alarm clock for easier mornings.'],
+            ['led-strip', [5], 'Smart RGB LED Strip Lights with Music Sync and App Control', 19.99, 0, ['led-strip-1', 'led-strip-2', 'led-strip-3', 'led-strip-4'], 0, 0, '', 'Smart RGB LED strip lights with app control and music sync. Add colour and mood to any room.'],
+            ['handheld-vac', [5], 'Rechargeable Cordless Handheld Vacuum Cleaner with Multi-Surface Attachments', 49.99, 0, ['handheld-vac-1', 'handheld-vac-2', 'handheld-vac-3', 'handheld-vac-4'], 0, 0, '', 'A cordless, rechargeable handheld vacuum with attachments for sofas, car seats, stairs and corners. Quick clean-ups without the cable.'],
+            ['smart-plug', [5], 'Wi-Fi Smart Plug with Energy Monitoring and App Control', 17.99, 0, ['smart-plug-1', 'smart-plug-2', 'smart-plug-3', 'smart-plug-4'], 0, 0, '', 'A Wi-Fi smart plug with energy monitoring and app control, so you can schedule appliances and see how much power they use.'],
+            ['table-lamp', [5], 'Rechargeable Touch-Control LED Table Lamp with Dimmable Brightness', 27.99, 0, ['table-lamp-1', 'table-lamp-2', 'table-lamp-3', 'table-lamp-4'], 0, 0, '', 'A rechargeable touch-control table lamp with dimmable brightness. Cordless, so it fits anywhere in the home.'],
+            ['fan-heater', [5], 'Portable Ceramic PTC Electric Fan Heater with Adjustable Thermostat', 34.99, 0, ['fan-heater-1', 'fan-heater-2', 'fan-heater-3', 'fan-heater-4'], 0, 0, '', 'A portable ceramic PTC fan heater with an adjustable thermostat. Quick warmth for bedrooms, home offices and other small rooms.'],
+            ['weather-station', [5], 'Wireless Digital Weather Station with Indoor Outdoor Temperature and Humidity Sensors', 34.99, 0, ['weather-station-1', 'weather-station-2', 'weather-station-3', 'weather-station-4'], 0, 0, '', 'A wireless digital weather station that shows indoor and outdoor temperature and humidity at a glance.'],
+            ['humidifier', [5], 'Ultrasonic Cool Mist Electric Humidifier with Adjustable Mist Settings', 34.99, 0, ['humidifier-1', 'humidifier-2', 'humidifier-3', 'humidifier-4'], 0, 0, '', 'An ultrasonic cool mist humidifier with adjustable mist settings to add comfortable moisture to dry air.']];
+        let P = R.map(a => ({ id: a[0], cs: a[1], n: a[2], p: a[3], was: a[4], imgs: a[5].map(x => ({ url: 'img/' + x + '.webp', alt: a[2] })), rt: a[6], rc: a[7], bd: a[8], d: a[9], vs: [{ id: 'v-' + a[0], title: 'Default', price: a[3], compareAt: a[4] || 0, available: true }] }));
+        const $ = s => document.querySelector(s), pb = id => P.find(p => p.id == id), gb = n => '£' + n.toFixed(2), esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+        let S = { cart: {}, wish: [] }, LIVE = false, CONF = null; try { S = JSON.parse(localStorage.getItem('vv')) || S } catch (e) { } delete S.last; S.wish = S.wish || []; const sv = () => { try { localStorage.setItem('vv', JSON.stringify({cart:S.cart,wish:S.wish})) } catch (e) { } };
+        const ic = (n, c = 'i') => `<svg class="${c}"><use href="#${n}"/></svg>`, stars = n => `<span class="rt">${ic('st', '').repeat(0)}${Array.from({ length: Math.round(n) }, () => '<svg><use href="#st"/></svg>').join('')}</span>`;
+        function art(p, k = 0) {
+            const c = p.col || '#7A3FE0', w = '#fff', d = '#1E1535', g = `<defs><linearGradient id="g${p.id}${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c}" stop-opacity=".18"/><stop offset="1" stop-color="${c}" stop-opacity=".42"/></linearGradient></defs><rect width="200" height="200" fill="url(#g${p.id}${k})"/><circle cx="${k ? 60 : 150}" cy="${k ? 150 : 50}" r="55" fill="${c}" opacity=".12"/><ellipse cx="100" cy="172" rx="56" ry="6" fill="#000" opacity=".12"/>`;
+            const A = {
+                airer: `<g stroke="#8d8aa0" stroke-width="5" stroke-linecap="round"><path d="M50 60L150 160M150 60L50 160"/></g><g fill="${w}" stroke="#9a98ad" stroke-width="2"><rect x="28" y="50" width="52" height="30" rx="3" transform="rotate(-18 54 65)"/><rect x="120" y="50" width="52" height="30" rx="3" transform="rotate(18 146 65)"/><rect x="62" y="84" width="76" height="26" rx="3"/></g><g stroke="#cfcddc"><path d="M66 92h68M66 100h68M40 56l40 14M160 56l-40 14"/></g>`,
+                mill: `<rect x="80" y="40" width="40" height="22" rx="8" fill="${d}"/><rect x="76" y="60" width="48" height="104" rx="10" fill="#c9cbd6"/><rect x="82" y="68" width="14" height="88" rx="6" fill="#fff" opacity=".6"/><rect x="82" y="124" width="36" height="34" rx="6" fill="${c}" opacity=".5"/><circle cx="100" cy="46" r="4" fill="${c}"/>`,
+                mug: `<path d="M60 70h72v70a16 16 0 01-16 16H76a16 16 0 01-16-16z" fill="${w}" opacity=".85" stroke="#fff" stroke-width="3"/><path d="M132 84h14a12 12 0 010 38h-14" fill="none" stroke="${d}" stroke-width="7"/><path d="M70 100h52v38a10 10 0 01-10 10H80a10 10 0 01-10-10z" fill="#7a4a2b"/><path d="M82 60c-6-10 6-14 0-24M102 60c-6-10 6-14 0-24" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></path>`,
+                caf: `<rect x="62" y="64" width="60" height="96" rx="6" fill="${w}" opacity=".8"/><rect x="66" y="108" width="52" height="48" fill="#5b3a22"/><path d="M122 80h18a10 10 0 010 50h-18" fill="none" stroke="${d}" stroke-width="7"/><path d="M92 26v38" stroke="${d}" stroke-width="5"/><rect x="58" y="58" width="68" height="10" rx="4" fill="${d}"/><circle cx="92" cy="24" r="8" fill="${d}"/>`,
+                knife: `<path d="M56 112h88l-8 52H64z" fill="#C8955A"/><g><path d="M70 112L64 44c8 0 14 6 14 14zM90 112L88 30c8 2 10 10 10 20zM112 112l4-78c8 4 8 14 6 24zM132 112l12-60c6 6 4 16-2 30z" fill="#d7d9e4" stroke="#8a8da3"/></g><g fill="${d}"><rect x="66" y="104" width="12" height="10" rx="2"/><rect x="86" y="104" width="12" height="10" rx="2"/><rect x="108" y="104" width="12" height="10" rx="2"/><rect x="128" y="104" width="12" height="10" rx="2"/></g>`,
+                garlic: `<path d="M70 156L96 90" stroke="#b9bccc" stroke-width="16" stroke-linecap="round"/><path d="M134 156L106 90" stroke="#b9bccc" stroke-width="16" stroke-linecap="round"/><rect x="84" y="56" width="32" height="40" rx="8" fill="#e8e9f0" stroke="#9a9db2" stroke-width="3"/><g fill="#555a72"><circle cx="94" cy="68" r="2"/><circle cx="100" cy="68" r="2"/><circle cx="106" cy="68" r="2"/><circle cx="94" cy="78" r="2"/><circle cx="100" cy="78" r="2"/><circle cx="106" cy="78" r="2"/></g>`,
+                spoon: `<path d="M56 158c26-20 50-60 62-96" stroke="#79b52e" stroke-width="14" stroke-linecap="round" fill="none"/><ellipse cx="136" cy="62" rx="26" ry="18" transform="rotate(-28 136 62)" fill="#a6d84a"/>`,
+                baster: `<ellipse cx="100" cy="52" rx="20" ry="30" fill="#4a4a5a"/><rect x="92" y="78" width="16" height="84" rx="4" fill="#d7d9e4" stroke="#8a8da3" stroke-width="2"/><path d="M96 162l4 14 4-14z" fill="#8a8da3"/>`,
+                open: `<rect x="64" y="86" width="80" height="26" rx="13" fill="#b9bccc" stroke="#7d8196" stroke-width="3"/><circle cx="82" cy="99" r="9" fill="${d}"/><rect x="104" y="92" width="32" height="14" rx="3" fill="#8a8da3"/>`,
+                gift: `<rect x="30" y="98" width="140" height="62" rx="8" fill="${d}"/><rect x="38" y="106" width="30" height="46" rx="4" fill="${w}" opacity=".8"/><rect x="74" y="60" width="44" height="90" rx="5" fill="${w}" opacity=".9"/><rect x="74" y="104" width="44" height="46" fill="#5b3a22"/><rect x="124" y="108" width="34" height="42" rx="6" fill="${w}" opacity=".8"/>`,
+                coast: `<g><circle cx="100" cy="110" r="46" fill="#fff"/><circle cx="100" cy="110" r="38" fill="none" stroke="${c}" stroke-width="2" stroke-dasharray="4 4"/><circle cx="100" cy="110" r="22" fill="${c}" opacity=".25"/></g><circle cx="118" cy="96" r="46" fill="#fff" opacity=".7"/>`,
+                brush: `<rect x="86" y="36" width="28" height="100" rx="10" fill="#d9a441"/><rect x="82" y="126" width="36" height="40" rx="6" fill="${d}"/><g stroke="#fff" stroke-width="2"><path d="M88 134v28M96 134v28M104 134v28M112 134v28"/></g>`
+            };
+            return `<svg viewBox="0 0 200 200" role="img" aria-label="${esc(p.n)}">${g}${A[p.art] || A.mug}</svg>`
+        }
+        function pic(p, k = 0) { const m = (p.imgs || []).filter(x => x.kind != 'video')[k]; return m ? `<img src="${m.url}" ${m.srcset ? `srcset="${m.srcset}"` : ''} alt="${esc(m.alt || p.n)}" loading="lazy">` : art(p, k) }
+        function cat(i, k = 0) { if (CI[i] && C[i] && C[i][0] == ["new", "cook", "bake", "laundry", "store", "elec"][i]) return `<img src="img/${CI[i]}.webp" alt="" loading="lazy">`; return cat0(i, k) }
+        function cat0(i, k = 0) { const c = C[i], h = `<svg viewBox="0 0 320 180"><defs><linearGradient id="c${i}${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c[3]}"/><stop offset="1" stop-color="${c[4]}"/></linearGradient></defs><rect width="320" height="180" fill="url(#c${i}${k})"/><circle cx="250" cy="40" r="70" fill="#fff" opacity=".12"/><circle cx="60" cy="170" r="60" fill="#fff" opacity=".1"/></svg>`; return h }
+        function card(p) { const w = S.wish.includes(p.id), ok = p.ok !== false, s = p.was > p.p; return `<div class="pc"><div class="imw"><a href="#p-${p.id}" class="im">${pic(p)}${p.imgs && p.imgs[1] ? `<img class="h2" src="${p.imgs[1].url}" alt="" loading="lazy">` : ''}</a><button class="wb" aria-label="Save" aria-pressed="${w}" onclick="tw('${p.id}')">${ic('h')}</button><button class="qb" ${ok ? '' : 'disabled'} aria-label="Add ${esc(p.n)} to basket" onclick="add('${p.id}')">${ic('b')}</button></div><div class="bd">${p.bd ? `<span class="${s ? 's' : ''}">${esc(p.bd)}</span>` : ''}${s && p.bd != 'Seasonal Savings' ? '<span class="s">Sale</span>' : ''}</div><a href="#p-${p.id}" class="t">${p.n}</a>${p.rc ? `<div class="rt">${stars(p.rt)} Rated: ${p.rt}</div>` : ''}<div class="pr ${s ? 'sl' : ''}">${gb(p.p)}${s ? `<s>${gb(p.was)}</s>` : ''}</div></div>` }
+        const grid = a => `<div class="gr">${a.map(card).join('')}</div>`;
+        function toast(m) { const t = $('#ts'); t.textContent = m; t.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('on'), 2200) }
+        function tw(id) { S.wish = S.wish.includes(id) ? S.wish.filter(x => x != id) : [...S.wish, id]; sv(); ui(); document.querySelectorAll(`.wb[onclick*="'${id}'"]`).forEach(b => b.setAttribute('aria-pressed', S.wish.includes(id))) }
+        const dv = p => (p.vs.find(x => x.available) || p.vs[0]).title, vp = (p, t) => (p.vs.find(x => x.title == t) || { price: p.p }).price;
+        function add(id, v, q = 1) { const p = pb(id); if (!p) return; const t = v || dv(p), k = id + '|' + t; S.cart[k] = (S.cart[k] || 0) + q; sv(); ui(); const fe = window.event && window.event.target && window.event.target.closest ? window.event.target.closest('button') : null; fly(fe); setTimeout(() => dr(1), fe ? 780 : 0); const b = $('#bc'); b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump') }
+        function fly(el) { const t = $('.ics .ib:last-child'); if (!el || !t || matchMedia('(prefers-reduced-motion:reduce)').matches) return; const a = el.getBoundingClientRect(), b = t.getBoundingClientRect(), d = document.createElement('div'), dx = b.left + b.width / 2 - a.left - a.width / 2, dy = b.top + b.height / 2 - a.top - a.height / 2; d.className = 'fy'; d.style.cssText = `left:${a.left + a.width / 2 - 18}px;top:${a.top + a.height / 2 - 18}px`; d.innerHTML = ic('b'); document.body.appendChild(d); d.animate([{ transform: 'scale(1)', opacity: 1 }, { transform: `translate(${dx / 2}px,${dy - 90}px) scale(1.25)`, opacity: 1, offset: .45 }, { transform: `translate(${dx}px,${dy}px) scale(.3)`, opacity: .5 }], { duration: 760, easing: 'ease-in-out' }).onfinish = () => { d.remove(); t.classList.add('shake'); setTimeout(() => t.classList.remove('shake'), 1300) } }
+        function mm(o) { const m = $('#mm'), h = $('#hm'); if (!o && !m.classList.contains('on')) return; m.classList.toggle('on', !!o); $('#ov').classList.toggle('on', !!o); document.body.style.overflow = o ? 'hidden' : ''; h.setAttribute('aria-expanded', !!o) }
+        function navM() {
+            const h = location.hash; let k = 0; const L = (href, t, x = '', img = '') => `<a href="${href}" class="${x} ${h == href ? 'on' : ''}" style="--i:${k++}"><span class="mi2">${img}${t}</span>${ic('ch')}</a>`;
+            $('#ml').innerHTML = `<h5>Shop</h5>${L('#all', 'All Products', '', `<span class="ai">${ic('b')}</span>`)}${C.map((c, i) => L('#c-' + i, c[1], '', CI[i] && c[0] == HH[i] ? `<img src="img/${CI[i]}.webp" alt="">` : '')).join('')}${L('#sale', 'Special Offers', 'of')}<h5>Help & info</h5>${[['faqs', 'FAQs'], ['delivery', 'Delivery'], ['returns', 'Returns & refunds'], ['contact', 'Contact us'], ['about', 'About us'], ['guarantee', 'Guarantee']].map(a => L('#' + a[0], a[1], 'sm')).join('')}`
+        }
+        function setq(k, d) { S.cart[k] += d; if (S.cart[k] < 1) delete S.cart[k]; sv(); ui(); dr(1, 1); if (location.hash == '#basket' || location.hash == '#checkout') route() }
+        const lines = () => Object.entries(S.cart).map(([k, q]) => { const [i, v] = k.split('|'), p = pb(i); return { k, p, v, q, u: p ? vp(p, v) : 0 } }).filter(l => l.p), tot = () => lines().reduce((a, l) => a + l.u * l.q, 0), cnt = () => lines().reduce((a, l) => a + l.q, 0);
+        function ui() { $('#bc').textContent = cnt(); $('#wc').textContent = S.wish.length; $('#bc').style.display = cnt() ? 'grid' : 'none'; $('#wc').style.display = S.wish.length ? 'grid' : 'none' }
+        function dr(o, keep) { const d = $('#dr'), L = lines(), t = tot(), r = Math.max(0, CFG.free - t); if (o) { d.innerHTML = `<div class="hh"><h3>Your basket (${cnt()})</h3><button class="ib" onclick="dr(0)" aria-label="Close">${ic('x')}</button></div><div class="bd2">${L.length ? `<p style="margin:12px 0 0;font-size:13px">${r ? `Spend <b>${gb(r)}</b> more for <b>free delivery</b>` : '🎉 You’ve unlocked <b>free delivery</b>'}</p><div class="fb"><i style="width:${Math.min(100, t / CFG.free * 100)}%"></i></div>` + L.map(l => `<div class="ln"><div class="im">${pic(l.p)}</div><div><b style="font-size:14px">${l.p.n}</b>${l.v == 'Default' ? '' : `<div class="mu">${l.v}</div>`}<div class="q" style="margin-top:6px"><button onclick="setq('${l.k}',-1)" aria-label="Less">−</button><span>${l.q}</span><button onclick="setq('${l.k}',1)" aria-label="More">+</button></div></div><div style="text-align:right"><b>${gb(l.u * l.q)}</b><br><button class="rm" onclick="setq('${l.k}',-99)">Remove</button></div></div>`).join('') : '<p style="text-align:center;padding:60px 0" class="mu">Your basket is empty.</p>'}</div>${L.length ? `<div class="ft"><div style="display:flex;justify-content:space-between;font-size:18px;font-weight:700;margin-bottom:14px"><span>Subtotal</span><span>${gb(t)}</span></div><a class="btn" style="width:100%" href="#checkout" onclick="dr(0)">Checkout securely</a><p style="text-align:center;margin:10px 0 0;font-size:12px" class="mu">${ic('sh', 'i').replace('class="i"', 'class="i" style="width:14px;height:14px;vertical-align:-2px"')} Secure payment · Pay with card, Apple Pay or Google Pay</p></div>` : ''}` } if (!keep) { d.classList.toggle('on', !!o); $('#ov').classList.toggle('on', !!o); document.body.style.overflow = o ? 'hidden' : '' } }
+        function nav() { nav0(); navM(); mm(0) }
+        function nav0() { const h = location.hash; $('#nv').innerHTML = `<a href="#all" class="${h == '#all' ? 'on' : ''}">All Products</a>` + C.map((c, i) => `<a href="#c-${i}" class="${h == '#c-' + i ? 'on' : ''} ${i == 0 ? '' : ''}">${c[1]}</a>`).join('') + `<a href="#sale" class="of ${h == '#sale' ? 'on' : ''}">Special Offers</a>` }
+        const TR = `<div class="tr"><div class="w"><div>${ic('tk')}<span><b>Free delivery over £40</b><small>Standard 3–5 working days</small></span></div><div>${ic('rt')}<span><b>30-day easy returns</b><small>Changed your mind? No problem</small></span></div><div>${ic('sh')}<span><b>Secure checkout</b><small>Encrypted card & wallet payments</small></span></div><div>${ic('hs')}<span><b>UK customer care</b><small>Real people, ready to help</small></span></div></div></div>`;
+        const crumb = (a) => `<div class="bc"><a href="#">Home</a> › ${a}</div>`;
+        function home() {
+            const nw = P.filter(p => p.cs.includes(0)).slice(0, 4), bs = [...new Set([...FEAT.map(pb).filter(Boolean), ...P])].slice(0, 4); return `<div class="hero"><div class="bl a"></div><div class="bl b"></div>${SPK}<div class="w"><div><span class="tag">Free delivery over £40</span><h1>Quality you’ll love, at prices you’ll never believe</h1><p>Thoughtfully designed kitchen, laundry and home essentials.</p><a class="btn k" href="#c-0">Shop new arrivals</a> <a class="btn o" href="#sale" style="margin-left:8px">Special offers</a></div><div class="hs">${['air-fryer', 'stand-mixer', 'dutch-oven'].map(i => `<div class="pc"><div class="im" style="border-radius:14px">${pic(pb(i) || P[0])}</div></div>`).join('')}</div></div></div>${TR}
+<section><div class="w"><div class="sh rvl"><h2>Shop by category</h2></div><div class="cats">${C.map((c, i) => `<a class="ct rvl" href="#c-${i}"><div class="im">${cat(i)}</div><div class="t"><span><h3>${c[1]}</h3><small>${c[2]}</small></span><span class="ar">${ic('ch')}</span></div></a>`).join('')}</div></div></section>
+<section style="padding-top:0"><div class="w"><div class="sh rvl"><h2>New in</h2><a href="#c-0">View all</a></div><div class="rvl">${grid(nw)}</div></div></section>
+<section style="padding-top:0"><div class="w"><div class="pro rvl"><div><span class="tag">Laundry day</span><h2>Fresh, clean and plastic-free</h2><p>Eco detergent sheets, laundry liquids and storage that keeps your utility room tidy. From £12.99.</p><a class="btn k" href="#c-3">Shop laundry</a></div><div class="im"><img src="img/laundry-room.webp" alt="Laundry essentials" loading="lazy"></div></div></div></section>
+<section style="padding-top:0"><div class="w"><a href="#sale" class="bn h rvl" aria-label="Shop special offers"><img src="img/bn-sale.webp" alt="Up to 50% off sale. Shop now" loading="lazy"></a></div></section>
+<section style="padding-top:0"><div class="w"><div class="sh rvl"><h2>Customer favourites</h2><a href="#all">View all</a></div><div class="rvl">${grid(bs)}</div><div style="text-align:center;margin-top:30px"><a class="btn o" href="#all">Shop all products</a></div></div></section>
+<section style="padding-top:0"><div class="w"><div class="sh"><h2>Why customers shop with us</h2></div><div class="rv">${[['Chosen with care', 'Practical, good-looking products for the kitchen, laundry and home, picked for everyday use.'], ['Easy returns', 'Changed your mind? You have 30 days to return unused items, simply and without fuss.'], ['Tracked delivery', 'Free standard delivery over £40, and next-day delivery available when you order before 9pm.']].map(r => `<div class="rvl"><b style="margin:0 0 6px;font-size:16px;color:var(--p)">${r[0]}</b>${r[1]}</div>`).join('')}</div></div></section>
+<section class="nl"><div class="w rvl"><h2>Sign up & save 10%</h2><p>Get deals, new arrivals and tips straight to your inbox.</p><form onsubmit="event.preventDefault();toast('Thanks! Check your inbox for your 10% code.');this.reset()"><input type="email" required placeholder="Your email address" aria-label="Email"><button class="btn k">Subscribe</button></form></div></section>`}
+        function list(t, a, bcm, sub = '', bn = '') { return `<div class="w pg">${crumb(bcm)}${bn ? `<div class="bn"><img src="img/${bn}.webp" alt="${t}"></div><div class="lh"><h1>${t}</h1><span class="mu">${a.length} products</span></div>` : `<div class="ph"><h1>${t}</h1><p class="mu">${sub}</p></div>`}<div class="fl"><select onchange="srt(this.value)" aria-label="Sort"><option value="">Sort: Featured</option><option value="a">Price: low to high</option><option value="d">Price: high to low</option></select><button class="${location.hash == '#all' ? 'on' : ''}" onclick="location.hash='all'">All</button>${C.map((c, i) => `<button class="${location.hash == '#c-' + i ? 'on' : ''}" onclick="location.hash='c-${i}'">${c[1]}</button>`).join('')}</div><div id="lg">${a.length ? grid(a) : (bn == 'bn-offers' ? '<p style="text-align:center" class="mu">No special offers running right now. <a class="u" style="color:var(--p);font-weight:700" href="#all">Browse all products</a></p>' : '<p style="text-align:center" class="mu">No products found. Try another search or browse our categories.</p>')}</div></div>` }
+        function srt(v) { const a = [...window.CUR]; if (v == 'a') a.sort((x, y) => x.p - y.p); if (v == 'd') a.sort((x, y) => y.p - x.p); $('#lg').innerHTML = grid(a) }
+        function pdp(id) { const p = pb(id); if (!p) return list('Not found', [], 'Product'); window.PV = p; const v = p.vs.find(x => x.available) || p.vs[0], s = v.compareAt > v.price; window.V = v.title; return `<div class="w pg">${crumb(`<a href="#c-${p.cs[0]}">${C[p.cs[0]] ? C[p.cs[0]][1] : 'Shop'}</a> › ${p.n}`)}<div class="pd"><div><div class="mi" id="mi">${pic(p)}</div><div class="th">${Array.from({ length: Math.max(1, (p.imgs || []).length) }, (_, k) => k).map(k => `<button aria-pressed="${k == 0}" onclick="th(${k})" aria-label="Image ${k + 1}">${pic(p, k)}</button>`).join('')}</div></div><div>${p.bd ? `<span class="bd" style="padding:0"><span class="${s ? 's' : ''}">${esc(p.bd)}</span></span>` : ''}<h1 style="margin-top:8px">${p.n}</h1>${p.rc ? `<div class="rt" style="padding:6px 0">${stars(p.rt)} ${p.rt}/5 · ${p.rc} reviews</div>` : ''}<div class="big" id="pp">${gb(v.price)}${s ? ` <s>${gb(v.compareAt)}</s><span class="sv">Save ${gb(v.compareAt - v.price)}</span>` : ''}</div><div class="mu" style="font-size:13px">Free delivery on orders over £40</div>${p.vs.length > 1 ? `<div class="vb">${p.vs.map((x, i) => `<button aria-pressed="${i == p.vs.indexOf(v)}" onclick="pickV(${i})">${x.title}</button>`).join('')}</div>` : ''}<div style="display:flex;gap:12px;margin:20px 0"><div class="q"><button onclick="qn(-1)" aria-label="Less">−</button><span id="qn">1</span><button onclick="qn(1)" aria-label="More">+</button></div><button class="btn" style="flex:1" id="ab" onclick="add('${p.id}',V,+$('#qn').textContent)">Add to basket</button><button class="btn o" style="padding:13px 15px" aria-label="Save" onclick="tw('${p.id}');toast('Saved to favourites')">${ic('h')}</button></div><div class="bx"><div>${ic('tk')}<span><b>Home delivery</b><small>Next day from £5.99 · standard from £3.99, free over £40</small></span></div><div>${ic('rt')}<span><b>30-day returns</b><small>Free, simple and no questions asked</small></span></div><div>${ic('sh')}<span><b>2-year guarantee</b><small>Quality you can trust</small></span></div></div><details open><summary>Product information</summary><p>${p.html || esc(p.d || '')}</p></details><details><summary>Delivery & returns</summary><p>Orders are dispatched within 1 working day. Free standard delivery over £40, otherwise £3.99. Return unused items within 30 days.</p></details></div></div><section style="padding-bottom:0"><div class="sh"><h2>You may also like</h2></div>${grid(P.filter(x => x.id != id).slice(0, 4))}</section></div>` }
+        function th(k) { $('#mi').innerHTML = pic(PV, k); document.querySelectorAll('.th button').forEach((b, i) => b.setAttribute('aria-pressed', i == k)) }
+        function qn(d) { const e = $('#qn'); e.textContent = Math.max(1, +e.textContent + d) }
+        function pickV(i) { const v = PV.vs[i]; V = v.title; document.querySelectorAll('.vb button').forEach((b, k) => b.setAttribute('aria-pressed', k == i)); $('#pp').innerHTML = gb(v.price); $('#ab').disabled = !v.available }
+        function calc() { const t = tot(), d = t >= CFG.free || !t ? 0 : CFG.del; return { t, d, total: t + d } }
+        function sumHtml() { const c = calc(); return `<div class="cd sm"><h2>In your basket</h2>${lines().map(l => `<div><span>${l.p.n} × ${l.q}</span><span>${gb(l.u * l.q)}</span></div>`).join('')}<div style="border-top:1px solid var(--ln);margin-top:6px"><span>Subtotal</span><span>${gb(c.t)}</span></div><div><span>Delivery</span><span>${c.d ? gb(c.d) : 'Free'}</span></div><div class="tot"><span>Total</span><span>${gb(c.total)}</span></div></div>` }
+        function checkout() {
+            const L = lines(); if (!L.length) return `<div class="w pg"><div class="ok"><h2>Your basket is empty</h2><p class="mu">Add something you love to get started.</p><a class="btn" href="#c-0">Continue shopping</a></div></div>`; if (!S.idem) { S.idem = 'vv-' + Date.now() + Math.random().toString(36).slice(2, 8); sv() }
+            const f = (n, l, o = {}) => `<label>${l}<input name="${n}" ${o.t ? `type="${o.t}"` : ''} ${o.r ? 'required' : ''} ${o.a ? `autocomplete="${o.a}"` : ''} ${o.p ? `pattern="${o.p}"` : ''} maxlength="${o.m || 100}"></label>`;
+            return `<div class="w pg"><div class="ph"><h1>Secure checkout</h1><p class="mu">${ic('sh', 'i').replace('class="i"', 'class="i" style="width:15px;height:15px;vertical-align:-3px"')} Your details are encrypted</p></div><div class="cg"><form id="cof" onsubmit="placeOrder(event)"><div class="cd"><h2>1. Your details</h2><div class="g2">${f('name', 'Full name', { r: 1, a: 'name' })}${f('phone', 'Mobile (for delivery updates)', { r: 1, t: 'tel', a: 'tel', m: 25 })}</div>${f('email', 'Email address', { r: 1, t: 'email', a: 'email', m: 254 })}<label style="font-weight:400"><input type="checkbox" name="mk" style="display:inline;width:auto;margin-right:8px">Email me exclusive offers</label></div><div class="cd"><h2>2. Delivery address</h2><div class="g2">${f('postcode', 'Postcode', { r: 1, a: 'postal-code', m: 9, p: '[A-Za-z]{1,2}[0-9][A-Za-z0-9]? ?[0-9][A-Za-z]{2}' })}${f('line1', 'Address line 1', { r: 1, a: 'address-line1' })}${f('line2', 'Address line 2 (optional)', { a: 'address-line2' })}${f('city', 'Town / city', { r: 1, a: 'address-level2', m: 60 })}</div>${f('county', 'County (optional)', { a: 'address-level1', m: 60 })}<input name="company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px"></div>${LIVE ? '' : payBox()}<p id="cerr" class="er" role="alert"></p><button class="btn k" id="pob" style="width:100%;padding:16px">${BT()}</button><p class="mu" style="text-align:center;font-size:12px">${LIVE ? 'Your order will be submitted unpaid.' : 'Demo checkout: no real payment is taken.'}</p></form><aside>${sumHtml()}</aside></div></div>`
+        }
+        async function placeOrder(e) {
+            e.preventDefault(); const f = e.target, v = n => f.elements[n].value.trim(), b = $('#pob'), er = $('#cerr'), bad = m => { er.textContent = m; er.style.display = 'block'; b.disabled = false; b.textContent = BT() }; er.style.display = 'none'; b.disabled = true; b.textContent = 'Please wait…';
+            const items = lines().map(l => ({ variantId: ((l.p.vs || []).find(x => x.title == l.v) || {}).id, quantity: l.q }));
+            if (!LIVE) return bad("Checkout unavailable. Please refresh.");
+            try { const r = await fetch('/api/store/checkout', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: v('email'), name: v('name'), phone: v('phone'), shipping: { line1: v('line1'), line2: v('line2'), city: v('city'), county: v('county'), postcode: v('postcode') }, marketingOptIn: f.elements.mk.checked, idempotencyKey: S.idem, company: v('company'), items }) }); const j = await r.json().catch(() => ({})); if (!r.ok) return bad(j.error || 'We couldn’t place your order. Please try again.'); f.reset(); S.last = { ref: j.ref, total: j.totalPence, msg: j.message, paid: false }; S.cart = {}; S.idem = null; sv(); ui(); location.hash = 'order-received' } catch (x) { bad('We couldn’t reach the shop. Please check your connection and try again.') }
+        }
+        function received() { const l = S.last; if (!l) return `<div class="w pg"><div class="ok"><h2>No recent order</h2><a class="btn" href="#c-0">Continue shopping</a></div></div>`; return `<div class="w pg"><div class="ok"><div class="ck"><svg class="i"><use href="#ck"/></svg></div><h2>Thank you for your order</h2><p><b>Order ${esc(l.ref)}</b> · Total ${gb(l.total / 100)}</p><p class="mu">${esc(l.msg || 'We’ve emailed your confirmation.')}</p><a class="btn" href="#">Continue shopping</a></div></div>` }
+        const BT = () => "Place order", PL = (k, c = '') => `<img class="pl ${c}" src="img/pay-${k}.png" alt="${k}">`;
+        function payBox() { return `<p>Orders are submitted unpaid. No card details are required.</p>` }
+        const fq = (q, a) => `<details><summary>${q}</summary><p>${a}</p></details>`, EM = 'hello@your-domain.example', PH = '0000 000 0000';
+        const INFO = {
+            help: ['Help centre', `<p class="lead">Answers, delivery details and ways to reach us.</p><div class="hc"><a href="#faqs"><b>FAQs</b><small>Quick answers to common questions</small></a><a href="#delivery"><b>Delivery</b><small>Options, costs and timings</small></a><a href="#returns"><b>Returns & refunds</b><small>30 days to change your mind</small></a><a href="#contact"><b>Contact us</b><small>We reply within one working day</small></a><a href="#guarantee"><b>Guarantee</b><small>Two years of peace of mind</small></a><a href="#about"><b>About us</b><small>Who we are</small></a></div>`],
+            faqs: ['FAQs', `<p class="lead">Can’t find what you need? <a class="u" href="#contact">Contact us</a>.</p>${fq('How much is delivery?', 'Standard delivery (3–5 working days) is £3.99, and free on orders over £40. Next-day delivery is £5.99 when you order before 9pm.')}${fq('Can I track my order?', 'Yes. As soon as your order is dispatched we email you a tracking link.')}${fq('How do I return an item?', 'Return unused items in their packaging within 30 days. See our <a class="u" href="#returns">returns page</a> for the steps.')}${fq('Which payment methods do you accept?', 'We accept Visa, Mastercard, American Express and Apple Pay. Your card details are encrypted and never stored on our site.')}${fq('Can I change or cancel my order?', 'Email us as soon as possible and we will do our best to change it before it is dispatched.')}${fq('An item arrived damaged. What now?', 'We are sorry. Contact us within 14 days with your order number and a photo, and we will send a replacement or refund.')}${fq('Do you deliver outside the UK?', 'Not at the moment. We deliver to addresses in the UK mainland.')}${fq('How do I use my discount code?', 'Enter it at checkout before you pay. Only one code can be used per order.')}`],
+            delivery: ['Delivery', `<p class="lead">Fast, tracked delivery across the UK.</p><table><tr><th>Service</th><th>Time</th><th>Cost</th></tr><tr><td>Standard delivery</td><td>3–5 working days</td><td>£3.99 (free over £40)</td></tr><tr><td>Next-day delivery</td><td>Order by 9pm, Monday–Friday</td><td>£5.99</td></tr></table><h2>Good to know</h2><p>Orders are dispatched within one working day. We email a tracking link once your parcel is on its way. Delivery is to UK mainland addresses; some Scottish Highlands, islands and Northern Ireland postcodes may take an extra 1–2 days.</p><h2>Missed delivery?</h2><p>The courier will leave a card or arrange a redelivery. If your parcel is late, <a class="u" href="#contact">contact us</a> and we will chase it.</p>`],
+            returns: ['Returns & refunds', `<p class="lead">Changed your mind? You have 30 days.</p><h2>How to return</h2><ol><li>Email us your order number and the item(s) you’d like to return.</li><li>We’ll send you a returns label.</li><li>Pack the item unused in its original packaging and drop it off.</li></ol><h2>Refunds</h2><p>Once we receive your return we refund the original payment method within 5 working days. Standard delivery costs are refunded if the whole order is returned.</p><h2>Faulty or damaged items</h2><p>Contact us and we’ll arrange a free collection and a replacement or full refund. This does not affect your statutory rights.</p><h2>Items we can’t take back</h2><p>For hygiene reasons we cannot accept opened laundry detergents or used items.</p>`],
+            contact: ['Contact us', `<p class="lead">We’re here Monday to Friday, 9am–5:30pm.</p><div class="cn2"><div><h2 style="margin-top:0">Get in touch</h2><p><b>Email:</b> ${EM}<br><b>Phone:</b> ${PH}</p><p>We reply to all emails within one working day. Please include your order number if you have one.</p></div><form onsubmit="event.preventDefault();toast('Thanks! We’ll reply within one working day.');this.reset()"><label>Your name<input required></label><label>Email address<input type="email" required></label><label>Order number (optional)<input></label><label>Message<textarea rows="4" required></textarea></label><button class="btn">Send message</button></form></div>`],
+            about: ['About us', `<p class="lead">Quality home essentials at prices you’ll love.</p><p>Valevoir is a UK online store for kitchen, cooking, baking, laundry, storage and electricals. We choose products that work hard every day, and we price them fairly.</p><h2>What we stand for</h2><p><b>Quality you can feel.</b> We choose every product with care.<br><b>Honest prices.</b> Great value without the gimmicks.<br><b>Simple service.</b> Tracked delivery, easy returns and real people to talk to.</p>`],
+            careers: ['Careers', `<p class="lead">Help us make everyday life at home a little easier.</p><p>We’re a small, friendly team that cares about doing things properly. Current roles:</p><table><tr><th>Role</th><th>Location</th></tr><tr><td>Customer Care Advisor</td><td>Remote, UK</td></tr><tr><td>Merchandising Assistant</td><td>Remote, UK</td></tr><tr><td>Warehouse Operative</td><td>UK</td></tr></table><p>To apply, email your CV to ${EM} with the role in the subject line.</p>`],
+            guarantee: ['Guarantee', `<p class="lead">Two years of peace of mind.</p><p>Every Valevoir product comes with a 2-year guarantee against faults in materials and workmanship. If something goes wrong, we’ll repair it, replace it or refund you.</p><h2>How to claim</h2><p>Email us with your order number and a photo or description of the problem. We’ll sort it out quickly.</p><h2>What’s not covered</h2><p>Normal wear and tear, accidental damage, misuse or products used commercially. This guarantee is in addition to your statutory rights.</p>`],
+            terms: ['Terms of service', `<p class="lead">Last updated: December 2026</p><h2>1. About us</h2><p>This website is operated by Valevoir Ltd (company number [to be added]), registered in England and Wales. Registered office: [address to be added].</p><h2>2. Orders</h2><p>Your order is an offer to buy. A contract is formed when we email you to confirm dispatch. We may decline an order, for example if a product is out of stock or priced incorrectly.</p><h2>3. Prices and payment</h2><p>Prices are in pounds sterling and include VAT where applicable. Payment is taken when you place your order.</p><h2>4. Delivery and returns</h2><p>See our <a class="u" href="#delivery">Delivery</a> and <a class="u" href="#returns">Returns</a> pages. You may cancel within 14 days of receipt under the Consumer Contracts Regulations.</p><h2>5. Liability</h2><p>Nothing limits our liability for death or personal injury caused by negligence, for fraud, or for anything we cannot lawfully limit.</p><h2>6. Governing law</h2><p>These terms are governed by the laws of England and Wales.</p>`],
+            privacy: ['Privacy policy', `<p class="lead">Last updated: December 2026</p><h2>What we collect</h2><p>Your name, email, phone number, delivery address and order history, so we can process and deliver your order. Card details are handled by our payment provider and are never stored on our servers.</p><h2>How we use it</h2><p>To fulfil orders, provide customer support, prevent fraud and, if you opt in, send you offers. You can unsubscribe at any time.</p><h2>Sharing</h2><p>We share data only with couriers, payment providers and service providers who help us run the shop. We never sell your data.</p><h2>Your rights</h2><p>Under UK GDPR you can request access, correction or deletion of your data. Contact us at ${EM}.</p>`],
+            cookies: ['Cookies policy', `<p class="lead">Last updated: December 2026</p><p>Cookies and similar storage keep the website working and help us understand how it is used.</p><table><tr><th>Type</th><th>Purpose</th></tr><tr><td>Essential</td><td>Remembers your basket and favourites, and keeps checkout secure.</td></tr><tr><td>Analytics</td><td>Helps us understand which pages are useful. Only with your consent.</td></tr></table><p>You can clear cookies in your browser settings at any time.</p>`]
+        };
+        function info(k) { const [t, h] = INFO[k], G = [['Help', ['faqs', 'delivery', 'returns', 'contact']], ['About', ['about', 'careers', 'guarantee']], ['Legal', ['terms', 'privacy', 'cookies']]]; return `<div class="w pg">${crumb(t)}<div class="ig"><aside class="in"><a href="#help" class="${k == 'help' ? 'on' : ''}">Help centre</a>${G.map(g => `<h5>${g[0].toUpperCase()}</h5>` + g[1].map(x => `<a href="#${x}" class="${k == x ? 'on' : ''}">${INFO[x][0]}</a>`).join('')).join('')}</aside><article class="ia"><h1>${t}</h1>${h}</article></div></div>` }
+        function route() {
+            const h = decodeURIComponent(location.hash.slice(1)), a = $('#app'); let x;
+            if (!h) { x = home() } else if (h[0] == 'c' && h[1] == '-') { const i = +h.slice(2), c = C[i]; if (!c) x = list('Not found', [], 'Shop'); else { window.CUR = P.filter(p => p.cs.includes(i)); x = list(c[1], CUR, c[1], c[2], bnr(i)) } }
+            else if (h == 'all') { window.CUR = P; x = list('All Products', P, 'All Products', P.length + ' products to explore') } else if (h == 'sale') { window.CUR = P.filter(p => p.was > p.p); x = list('Special Offers', CUR, 'Special Offers', 'Seasonal savings while stocks last', 'bn-offers') }
+            else if (h[0] == 's' && h[1] == '-') { const q = h.slice(2).toLowerCase(); window.CUR = P.filter(p => p.n.toLowerCase().includes(q)); x = list(`Results for “${esc(q)}”`, CUR, 'Search') }
+            else if (h == 'wishlist') { window.CUR = P.filter(p => S.wish.includes(p.id)); x = list('Your favourites', CUR, 'Favourites') }
+            else if (h[0] == 'p' && h[1] == '-') x = pdp(h.slice(2)); else if (INFO[h]) x = info(h); else if (h == 'basket' || h == 'checkout') x = checkout(); else if (h == 'order-received') x = received(); else x = home();
+            document.querySelector('meta[data-private]')?.remove();
+            if (['checkout','basket','order-received'].includes(h)) {
+                const robots = document.createElement('meta');
+                robots.name = 'robots'; robots.dataset.private = 'true';
+                robots.content = 'noindex,nofollow,noarchive,nosnippet'; document.head.append(robots);
+            }
+            if (h !== 'order-received') delete S.last;
+            a.innerHTML = x; nav(); window.scrollTo({ top: 0 }); const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vis'); io.unobserve(e.target) } }), { threshold: .12 }); document.querySelectorAll('.rvl').forEach(e => io.observe(e))
+        }
+        async function loadLive() {
+            try {
+                const r = await fetch('/api/store/catalog', { cache: 'no-store' }); if (!r.ok) return; const d = await r.json(); if (!Array.isArray(d.products) || !d.products.length || !Array.isArray(d.collections)) return;
+                const pal = ['#7A3FE0', '#E4137C', '#4E0F9E', '#2C8C7E', '#3A2FA0', '#B07BFF']; C = d.collections.map((c, i) => [c.handle, esc(c.title), esc(c.description || ''), pal[i % 6], '#C9B0F5']);
+                P = d.products.map((x, i) => ({ id: x.handle, cs: x.collections.map(h => C.findIndex(c => c[0] == h)).filter(i => i >= 0), n: esc(x.title), p: x.price, was: x.compareAt || 0, vs: x.variants.map(v => ({ ...v, title: esc(v.title) })), html: x.descriptionHtml, imgs: x.images || [], art: 'mug', col: pal[i % 6], ok: x.available, rt: 5, rc: 0, bd: x.compareAt > x.price ? 'Sale' : '' })); LIVE = true;
+                try { const cr = await fetch('/api/store/config', { cache: 'no-store' }); if (cr.ok) { CONF = await cr.json(); CFG.free = CONF.delivery.freeOverPence === null ? 1e9 : CONF.delivery.freeOverPence / 100; CFG.del = CONF.delivery.flatPence / 100 } } catch (e) { }
+                Object.keys(S.cart).forEach(k => { const [i, v] = k.split('|'), p = pb(i); if (!p || !p.vs.find(y => y.title == v)) delete S.cart[k] }); sv()
+            } catch (e) { }
+        }
+        $('#ann div').innerHTML = Array(8).fill('<span>FREE DELIVERY ON ORDERS OVER £40</span><span>30-DAY RETURNS</span><span>SECURE CHECKOUT</span>').join('');
+        addEventListener('hashchange', route); addEventListener('keydown', e => { if (e.key == 'Escape') { dr(0); mm(0) } });
+        addEventListener('scroll', () => { const m = document.documentElement.scrollHeight - innerHeight; $('#sp').style.width = (m > 0 ? scrollY / m * 100 : 0) + '%'; $('#tp').classList.toggle('on', scrollY > 600) }, { passive: true }); $('#tp').onclick = () => scrollTo({ top: 0, behavior: 'smooth' });
+        document.addEventListener('click', e => { const b = e.target.closest('.btn'); if (!b) return; const r = b.getBoundingClientRect(), z = Math.max(r.width, r.height), x = document.createElement('span'); x.className = 'rp'; x.style.cssText = `width:${z}px;height:${z}px;left:${e.clientX - r.left - z / 2}px;top:${e.clientY - r.top - z / 2}px`; b.appendChild(x); setTimeout(() => x.remove(), 600) });
+        { const si = $('.sb input'), ph = ['Search kitchen…', 'Search baking…', 'Search laundry…', 'Search storage…', 'Search electricals…']; let k = 0; setInterval(() => { if (document.activeElement !== si && !si.value) { k = (k + 1) % ph.length; si.placeholder = ph[k] } }, 2600) } ui(); $('#app').innerHTML = '<div class="w pg"><div class="gr">' + '<div class="sk"></div>'.repeat(4) + '</div></div>'; loadLive().then(() => { ui(); route() });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,13 @@
+.env*
+!.env.example
+/vendor/
+/node_modules/
+/public/build/
+/public/uploads/
+/public/hot
+*.sqlite*
+*.log
+/storage/*/*
+/bootstrap/cache/*.php
+.phpunit.result.cache
+.vercel/
