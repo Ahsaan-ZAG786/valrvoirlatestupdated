@@ -13,7 +13,12 @@ return Application::configure(basePath: dirname(__DIR__))
     )
     ->withMiddleware(function (Middleware $middleware): void {
         $middleware->prepend(\App\Http\Middleware\PrivateResponse::class);
-        $middleware->trustProxies(at: '*');
+        if (env("VALEVOIR_CONTAINER")) {
+            $middleware->trustHosts(at: fn () => ["^".preg_quote(parse_url(config("app.url"), PHP_URL_HOST))."$"], subdomains: false);
+        }
+        if (env('TRUSTED_PROXIES')) {
+            $middleware->trustProxies(at: explode(',', env('TRUSTED_PROXIES')), headers: Request::HEADER_X_FORWARDED_PROTO | Request::HEADER_X_FORWARDED_FOR);
+        }
 
         $middleware->validateCsrfTokens(except: [
             'api/store/*',

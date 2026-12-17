@@ -464,16 +464,16 @@ class ProductsController extends Controller
             }
 
             $filename = Str::uuid() . '.' . $file->extension();
-            $file->move(public_path('uploads'), $filename);
-            $url = '/uploads/' . $filename;
+            $bytes = $file->getSize();
+            [$provider, $url] = app(\App\Services\CatalogMedia::class)->store($file, $filename, $mime);
 
             $media = Media::create([
                 'kind' => $isVideo ? 'video' : 'image',
-                'provider' => 'local',
+                'provider' => $provider,
                 'public_id' => $filename,
                 'url' => $url,
                 'mime_type' => $mime,
-                'bytes' => filesize(public_path('uploads/' . $filename)) ?: 0,
+                'bytes' => $bytes,
             ]);
 
             $results[] = [
@@ -492,7 +492,9 @@ class ProductsController extends Controller
         if (ProductImage::where('media_id', $media->id)->exists() || Variant::where('image_id', $media->id)->exists()) {
             return response()->json(['error' => 'Media is still in use.'], 409);
         }
-        if ($media->public_id && file_exists(public_path('uploads/' . $media->public_id))) {
+        if ($media->provider === 'blob') {
+            app(\App\Services\CatalogMedia::class)->remove($media->url);
+        } elseif ($media->public_id && file_exists(public_path('uploads/' . $media->public_id))) {
             @unlink(public_path('uploads/' . $media->public_id));
         }
         $media->delete();

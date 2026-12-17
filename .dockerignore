@@ -1,0 +1,13 @@
+.git
+.env*
+.vercel
+node_modules
+vendor
+storage
+bootstrap/cache
+public/build
+public/uploads
+public/hot
+**/*.sqlite*
+**/*.log
+**/*.zip
