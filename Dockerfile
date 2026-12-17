@@ -6,8 +6,8 @@ COPY . .
 RUN npm run build && test -s public/build/manifest.json
 
 FROM php:8.4-apache-bookworm AS base
-RUN apt-get update && apt-get install -y --no-install-recommends unzip libonig-dev libxml2-dev libsqlite3-dev \
- && docker-php-ext-install pdo_mysql bcmath mbstring dom xml xmlwriter pdo_sqlite opcache \
+RUN apt-get update && apt-get install -y --no-install-recommends unzip libpq-dev \
+ && docker-php-ext-install -j2 pdo_mysql pdo_pgsql bcmath opcache \
  && rm -rf /var/lib/apt/lists/* && a2enmod rewrite headers
 WORKDIR /var/www/html
 COPY . .
