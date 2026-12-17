@@ -68,7 +68,10 @@ $hit('/api/store/products/sample', 200);
 foreach (['guest-one', 'guest-two'] as $key) {
     $hit('/api/store/checkout', 201, $payload + ['idempotencyKey' => $key]);
 }
-[$first, $second] = Order::all();
+$hit('/api/store/checkout', 200, $payload + ['idempotencyKey' => 'guest-one']);
+checkResult(Order::count() === 2 && DB::table('order_number_counters')->value('last_number') == 2);
+[$first, $second] = Order::orderBy('number')->get();
+checkResult($first->number == 1 && $second->number == 2);
 checkResult($first->shipping_address['sealed'] !== $second->shipping_address['sealed']);
 checkResult(!str_contains(json_encode($first), 'Example Lane'));
 $password = bin2hex(random_bytes(24));

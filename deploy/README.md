@@ -15,3 +15,5 @@ Use the repository root, Dockerfile production target and port 8080. Do not sele
 
 ### Managed database URL alternative
 Connect a dedicated PostgreSQL integration (e.g. Neon) in the Vercel Marketplace to this project. Select separate databases for Preview and Production. The container accepts the integration's sensitive DATABASE_URL (preferred) or DB_URL instead of DB_HOST, DB_DATABASE, DB_USERNAME and DB_PASSWORD. Use only one configuration. PostgreSQL requires TLS. MySQL remains supported. Use a direct, non-pooled connection to the same database for the separate migration job. Do not migrate a populated MySQL database by changing its driver; this option is for a new empty database. Test on staging before promotion.
+
+For Neon release jobs inject DATABASE_URL_UNPOOLED for plan and migrate only (direct TLS URL to the same branch as the web pool). Do not place migration credentials in web instances. Pause checkout writers during the initial order_number_counters migration and until all old application instances drain. Confirm last_number is at least MAX(orders.number) before resuming writes. Test the restore process on an isolated branch before release.

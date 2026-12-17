@@ -29,6 +29,10 @@ class CheckoutService
         $tax = StoreSettingsService::get('tax');
 
         return DB::transaction(function () use ($data, $delivery, $tax) {
+            // Serialize allocation and the idempotency check in the same transaction.
+            $counter = DB::table('order_number_counters')->where('id', 1);
+            $last = (clone $counter)->lockForUpdate()->value('last_number');
+            abort_if($last === null, 503);
             $existing = Order::where('idempotency_key', $data['idempotencyKey'])->first();
             if ($existing) {
                 return [
@@ -49,6 +53,7 @@ class CheckoutService
 
             $variants = Variant::with('product:id,title,status')
                 ->whereIn('id', array_keys($wanted))
+                ->orderBy('id')
                 ->lockForUpdate()
                 ->get()
                 ->keyBy('id');
@@ -113,8 +118,8 @@ class CheckoutService
             ];
 
 
-            $maxNumber = (int) (Order::lockForUpdate()->max('number') ?? 0);
-            $nextNumber = $maxNumber + 1;
+            $nextNumber = (int) $last + 1;
+            $counter->update(['last_number' => $nextNumber]);
 
             $order = Order::create([
                 'number' => $nextNumber,
@@ -167,6 +172,6 @@ class CheckoutService
                 'totalPence' => $order->total_pence,
                 'repeat' => false,
             ];
-        });
+        }, 3);
     }
 }
